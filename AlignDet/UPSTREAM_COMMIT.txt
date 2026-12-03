@@ -1,0 +1,6 @@
+Original source: https://github.com/liming-ai/AlignDet
+Resolved source: https://github.com/liming-ai/AlignDet
+Imported upstream SHA: d29f70ba9996dbdef6d49b1fe69f2a2880ee5c79
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
