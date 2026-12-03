@@ -1,0 +1,6 @@
+Original source: https://github.com/zkkli/RepQ-ViT
+Resolved source: https://github.com/zkkli/RepQ-ViT
+Imported upstream SHA: a160561b9233945e6680132f129d13041b787318
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
