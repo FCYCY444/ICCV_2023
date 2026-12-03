@@ -1,0 +1,6 @@
+Original source: https://github.com/zcablii/LSKNet
+Resolved source: https://github.com/zcablii/LSKNet
+Imported upstream SHA: 4671650cb38830370d63df81078338c2a3b8eb58
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
