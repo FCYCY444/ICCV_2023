@@ -1,0 +1,6 @@
+Original source: https://github.com/EricZsy/ROG
+Resolved source: https://github.com/EricZsy/ROG
+Imported upstream SHA: 1dad3cf68376bd41f0e08292108a5e4a47c15903
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
