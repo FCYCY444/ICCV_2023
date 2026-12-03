@@ -1,0 +1,6 @@
+Original source: https://github.com/bravezzzzzz/RecursiveDet
+Resolved source: https://github.com/bravezzzzzz/RecursiveDet
+Imported upstream SHA: 1785b453da558fa48742e21ad3d4cfefec896d47
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
