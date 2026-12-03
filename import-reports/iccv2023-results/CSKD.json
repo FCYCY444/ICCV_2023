@@ -1,0 +1,798 @@
+{
+  "folder": "CSKD",
+  "repo": "Zzzzz1/CSKD",
+  "resolved_repo": "Zzzzz1/CSKD",
+  "status": "imported",
+  "upstream_commit": "fa0d8b8d922f4914d7d82feaded69845d21e47b4",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "6004a2a5afd7612ec794759c8547889531b6430fe4e1789f726ccdd303a96f47",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 129,
+  "code_file_count": 119,
+  "source_bytes": 2344277,
+  "example_file": "main.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".github/cskd.png",
+      "sha": "5ee332cf1cebd51e3db85cfbd93c68c0b53df7da",
+      "mode": "100644",
+      "bytes": 907154
+    },
+    {
+      "path": ".gitignore",
+      "sha": "68bc17f9ff2104a9d7b6777058bb4c343ca72609",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "LICENSE",
+      "sha": "7c3048a4851d1aeae6820f361b3b23904264eb01",
+      "mode": "100644",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha": "238bf1a180d8c2c9a2619f0de838b2cf4440bc12",
+      "mode": "100644",
+      "bytes": 1707
+    },
+    {
+      "path": "configs/cskd_base.py",
+      "sha": "433d094977f460e1a6a8bb0bc7adf5762255ab88",
+      "mode": "100644",
+      "bytes": 2409
+    },
+    {
+      "path": "configs/cskd_small.py",
+      "sha": "ae48e039a2952f936ca19d935b572d2675712503",
+      "mode": "100644",
+      "bytes": 2408
+    },
+    {
+      "path": "configs/cskd_tiny.py",
+      "sha": "4e867730f7d2d2898837bfe19568656a19aabc1f",
+      "mode": "100644",
+      "bytes": 2409
+    },
+    {
+      "path": "cskd/__init__.py",
+      "sha": "3b537ca88923325547ebce7eb67fe9581392ebfd",
+      "mode": "100644",
+      "bytes": 102
+    },
+    {
+      "path": "cskd/config.py",
+      "sha": "0e309b273765d2581e602cdf5c0d762d19df2e85",
+      "mode": "100644",
+      "bytes": 850
+    },
+    {
+      "path": "cskd/cskd.py",
+      "sha": "9175db40183cce70af09e3e750f8dff2c9ed9203",
+      "mode": "100644",
+      "bytes": 3924
+    },
+    {
+      "path": "cskd/dataset.py",
+      "sha": "78d506d3a72969055876480a5cb0361b42680080",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "cskd/metric.py",
+      "sha": "a216833691df496112a0dab17d370c4248309438",
+      "mode": "100644",
+      "bytes": 2420
+    },
+    {
+      "path": "cskd/models/__init__.py",
+      "sha": "2ef4918a5fc09db3dfb248e7cfd87f70e9e5bba1",
+      "mode": "100644",
+      "bytes": 1784
+    },
+    {
+      "path": "cskd/models/beit.py",
+      "sha": "f644b657a01c1b10099df280382964a575aa3267",
+      "mode": "100644",
+      "bytes": 18558
+    },
+    {
+      "path": "cskd/models/byoanet.py",
+      "sha": "f44040b09ab0eebafc6a2960c3b43b37f16334de",
+      "mode": "100644",
+      "bytes": 18350
+    },
+    {
+      "path": "cskd/models/byobnet.py",
+      "sha": "fa57943aa72de8d4184ae2fc0be87a24cb798d89",
+      "mode": "100644",
+      "bytes": 62040
+    },
+    {
+      "path": "cskd/models/cait.py",
+      "sha": "978db1ab836a020f6c85cc94f3774361f924128c",
+      "mode": "100644",
+      "bytes": 14940
+    },
+    {
+      "path": "cskd/models/coat.py",
+      "sha": "18ff8ab9bb8735a51b5d849c10553cbd76f18caa",
+      "mode": "100644",
+      "bytes": 26936
+    },
+    {
+      "path": "cskd/models/convit.py",
+      "sha": "1a4c1810ae6c01adc18980d87a1e858601d9440b",
+      "mode": "100644",
+      "bytes": 13952
+    },
+    {
+      "path": "cskd/models/convmixer.py",
+      "sha": "a24007826594f0f23b30c778eabebce75b947915",
+      "mode": "100644",
+      "bytes": 3631
+    },
+    {
+      "path": "cskd/models/convnext.py",
+      "sha": "3b8a049e2e39305b720fa0c81408736500ea8efc",
+      "mode": "100644",
+      "bytes": 17427
+    },
+    {
+      "path": "cskd/models/crossvit.py",
+      "sha": "acf9a47de7c3b209ab23005ea638a121664f70b6",
+      "mode": "100644",
+      "bytes": 22472
+    },
+    {
+      "path": "cskd/models/cspnet.py",
+      "sha": "4feb341c2bb7f147e57ce07a3eadac42f0575433",
+      "mode": "100644",
+      "bytes": 18221
+    },
+    {
+      "path": "cskd/models/densenet.py",
+      "sha": "38a19727874bfb08cf20281ec8e85b8cc7c60688",
+      "mode": "100644",
+      "bytes": 15611
+    },
+    {
+      "path": "cskd/models/dla.py",
+      "sha": "f6e4dd285db53cd547ecb1f913219890517e3c00",
+      "mode": "100644",
+      "bytes": 17205
+    },
+    {
+      "path": "cskd/models/dpn.py",
+      "sha": "c4e380b1e31d63a6a6381352eb2ce1555fbbff3b",
+      "mode": "100644",
+      "bytes": 12448
+    },
+    {
+      "path": "cskd/models/efficientnet.py",
+      "sha": "9c0d5af66fbe12d928249af2948e901ef21b069a",
+      "mode": "100644",
+      "bytes": 97919
+    },
+    {
+      "path": "cskd/models/efficientnet_blocks.py",
+      "sha": "aef662953dbb38bec07e7cb846fc7e6f102738e8",
+      "mode": "100644",
+      "bytes": 12442
+    },
+    {
+      "path": "cskd/models/efficientnet_builder.py",
+      "sha": "8192f4e572ae032803f42f29bdbcf42f9376f9d5",
+      "mode": "100644",
+      "bytes": 19459
+    },
+    {
+      "path": "cskd/models/factory.py",
+      "sha": "6d3fd982f0734732544a70d4733c02a882936223",
+      "mode": "100644",
+      "bytes": 3305
+    },
+    {
+      "path": "cskd/models/features.py",
+      "sha": "b1d6890f3ed07311c5484b4a397c3b1da555880a",
+      "mode": "100644",
+      "bytes": 12155
+    },
+    {
+      "path": "cskd/models/fx_features.py",
+      "sha": "5a25ee3e503cabbe41dd57a0877941b376481b00",
+      "mode": "100644",
+      "bytes": 2855
+    },
+    {
+      "path": "cskd/models/ghostnet.py",
+      "sha": "3b6f90a42fa02099f7c2d769d97ec359bd82733d",
+      "mode": "100644",
+      "bytes": 9326
+    },
+    {
+      "path": "cskd/models/gluon_resnet.py",
+      "sha": "027a10b534b50e94775d463304235256f1cfc16f",
+      "mode": "100644",
+      "bytes": 11362
+    },
+    {
+      "path": "cskd/models/gluon_xception.py",
+      "sha": "fbd668a585e676726a7a6f8bd43642e57e4566e2",
+      "mode": "100644",
+      "bytes": 8705
+    },
+    {
+      "path": "cskd/models/hardcorenas.py",
+      "sha": "9988a0444558d9e7f4b640ff468cc63b1dc1d7f4",
+      "mode": "100644",
+      "bytes": 8036
+    },
+    {
+      "path": "cskd/models/helpers.py",
+      "sha": "16ce64d0bfcea38f38861786bf82621a598f56d4",
+      "mode": "100644",
+      "bytes": 22659
+    },
+    {
+      "path": "cskd/models/hrnet.py",
+      "sha": "c56964f64feec08f10b02ad368987eecd46db618",
+      "mode": "100644",
+      "bytes": 29402
+    },
+    {
+      "path": "cskd/models/hub.py",
+      "sha": "65e7ba9a1fd4038f206b0c5166ed5e207fe9d9c4",
+      "mode": "100644",
+      "bytes": 5988
+    },
+    {
+      "path": "cskd/models/inception_resnet_v2.py",
+      "sha": "716728495a668ae4a11257d32780059b51b28763",
+      "mode": "100644",
+      "bytes": 12464
+    },
+    {
+      "path": "cskd/models/inception_v3.py",
+      "sha": "cbb1107b39b18418769f7cf775490cec4e95bb5b",
+      "mode": "100644",
+      "bytes": 17469
+    },
+    {
+      "path": "cskd/models/inception_v4.py",
+      "sha": "cc899e15daf8087ae6acb17017079c292a1e3aa7",
+      "mode": "100644",
+      "bytes": 10804
+    },
+    {
+      "path": "cskd/models/layers/__init__.py",
+      "sha": "706d9dc8fbece293bf155a4fd5a2d2c84588a73d",
+      "mode": "100644",
+      "bytes": 2213
+    },
+    {
+      "path": "cskd/models/layers/activations.py",
+      "sha": "e16b3bd3a1898365530c1ffc5154a0a4746a136e",
+      "mode": "100644",
+      "bytes": 4040
+    },
+    {
+      "path": "cskd/models/layers/activations_jit.py",
+      "sha": "b4a516530ad0abf41f720ac83d02791179bb7b67",
+      "mode": "100644",
+      "bytes": 2529
+    },
+    {
+      "path": "cskd/models/layers/activations_me.py",
+      "sha": "9a12bb7ebbfef02c508801742d38da6b48dd1bb6",
+      "mode": "100644",
+      "bytes": 5886
+    },
+    {
+      "path": "cskd/models/layers/adaptive_avgmax_pool.py",
+      "sha": "ebc6ada8c5b28c7eac5785b0cc2933eb01a15d46",
+      "mode": "100644",
+      "bytes": 3890
+    },
+    {
+      "path": "cskd/models/layers/attention_pool2d.py",
+      "sha": "66e49b8a93d7455077866f74421e0027ca73d95a",
+      "mode": "100644",
+      "bytes": 6866
+    },
+    {
+      "path": "cskd/models/layers/blur_pool.py",
+      "sha": "ca4ce756e434d577c38a20e2e8de2909777862d4",
+      "mode": "100644",
+      "bytes": 1591
+    },
+    {
+      "path": "cskd/models/layers/bottleneck_attn.py",
+      "sha": "c3db464e5ab4f2d3478293034e90a0939dadb628",
+      "mode": "100644",
+      "bytes": 6895
+    },
+    {
+      "path": "cskd/models/layers/cbam.py",
+      "sha": "bacf5cf07b695ce6c5fd87facc79f6a5773e6ecf",
+      "mode": "100644",
+      "bytes": 4418
+    },
+    {
+      "path": "cskd/models/layers/classifier.py",
+      "sha": "798748daccbc564f441d1ffadf0b815e810ea29b",
+      "mode": "100644",
+      "bytes": 2231
+    },
+    {
+      "path": "cskd/models/layers/cond_conv2d.py",
+      "sha": "8b4bbca84d6f12e0fb875b4edb435b976fc649d6",
+      "mode": "100644",
+      "bytes": 5129
+    },
+    {
+      "path": "cskd/models/layers/config.py",
+      "sha": "f07b9d782ba0597c174dee81097c28280335fdba",
+      "mode": "100644",
+      "bytes": 3069
+    },
+    {
+      "path": "cskd/models/layers/conv2d_same.py",
+      "sha": "75f0f98d4ec1e3f4a0dc004b977815afaa25e7fc",
+      "mode": "100644",
+      "bytes": 1490
+    },
+    {
+      "path": "cskd/models/layers/conv_bn_act.py",
+      "sha": "33005c37b752bd995aeb983ad8480c36b94d0a0c",
+      "mode": "100644",
+      "bytes": 1404
+    },
+    {
+      "path": "cskd/models/layers/create_act.py",
+      "sha": "aa557692accff431fe1f9cfb7a5c6d94314b14f6",
+      "mode": "100644",
+      "bytes": 5359
+    },
+    {
+      "path": "cskd/models/layers/create_attn.py",
+      "sha": "028c0f75960d513294d997e3c6c180566e97536a",
+      "mode": "100644",
+      "bytes": 3526
+    },
+    {
+      "path": "cskd/models/layers/create_conv2d.py",
+      "sha": "3a0cc03a5c8c23fe047d1d3c24782700422e2e6e",
+      "mode": "100644",
+      "bytes": 1500
+    },
+    {
+      "path": "cskd/models/layers/create_norm_act.py",
+      "sha": "5b5629457dc14b5da3b9673b7e21d7d80f7cda4c",
+      "mode": "100644",
+      "bytes": 3450
+    },
+    {
+      "path": "cskd/models/layers/drop.py",
+      "sha": "90c1933a1b3bafc5321d56b06f569da192b75974",
+      "mode": "100644",
+      "bytes": 6732
+    },
+    {
+      "path": "cskd/models/layers/eca.py",
+      "sha": "e29be6ac3c95bb61229cdcdd659ec89d541f1a53",
+      "mode": "100644",
+      "bytes": 6386
+    },
+    {
+      "path": "cskd/models/layers/evo_norm.py",
+      "sha": "6ef0c881e1b7492138be3f66b1dff46fa4098341",
+      "mode": "100644",
+      "bytes": 3519
+    },
+    {
+      "path": "cskd/models/layers/gather_excite.py",
+      "sha": "2d60dc961e2b5e135d38e290b8fa5820ef0fe18f",
+      "mode": "100644",
+      "bytes": 3824
+    },
+    {
+      "path": "cskd/models/layers/global_context.py",
+      "sha": "de7fb5c15f08a5c2fe42cb7c174fff92d6b0d3bf",
+      "mode": "100644",
+      "bytes": 2445
+    },
+    {
+      "path": "cskd/models/layers/halo_attn.py",
+      "sha": "f2ac64f85e08a24646434fc0a995afa0fd9b9ee7",
+      "mode": "100644",
+      "bytes": 10662
+    },
+    {
+      "path": "cskd/models/layers/helpers.py",
+      "sha": "cc54ca7f8a24de7e1ee0e5d27decf3e88c55ece3",
+      "mode": "100644",
+      "bytes": 748
+    },
+    {
+      "path": "cskd/models/layers/inplace_abn.py",
+      "sha": "3aae7cf563edfe6c9d2bf1a9f3994d911aacea23",
+      "mode": "100644",
+      "bytes": 3353
+    },
+    {
+      "path": "cskd/models/layers/lambda_layer.py",
+      "sha": "e50b43c8c55a371fd7466dcb58bb329ec652b131",
+      "mode": "100644",
+      "bytes": 5941
+    },
+    {
+      "path": "cskd/models/layers/linear.py",
+      "sha": "38fe3380b067ea0b275c45ffd689afdeb4598f3c",
+      "mode": "100644",
+      "bytes": 743
+    },
+    {
+      "path": "cskd/models/layers/median_pool.py",
+      "sha": "40bd71a7a3840aaebefd2af0a99605b845054cd7",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "cskd/models/layers/mixed_conv2d.py",
+      "sha": "fa0ce565c0a9d348d4e68165960fa77fcf7f70d7",
+      "mode": "100644",
+      "bytes": 1843
+    },
+    {
+      "path": "cskd/models/layers/mlp.py",
+      "sha": "a85e28d00c27e5d33dd9c41b04043c2660817799",
+      "mode": "100644",
+      "bytes": 4097
+    },
+    {
+      "path": "cskd/models/layers/non_local_attn.py",
+      "sha": "881fa36d11a5f5da682969c9786f2ed45fcb853b",
+      "mode": "100644",
+      "bytes": 6209
+    },
+    {
+      "path": "cskd/models/layers/norm.py",
+      "sha": "85297420388a51d9ed49b1474e966aff6f9fe574",
+      "mode": "100644",
+      "bytes": 876
+    },
+    {
+      "path": "cskd/models/layers/norm_act.py",
+      "sha": "2e15181fdc848574841928e7d9cfa1873196541f",
+      "mode": "100644",
+      "bytes": 3545
+    },
+    {
+      "path": "cskd/models/layers/padding.py",
+      "sha": "34afc37c6c59c8782ad29c7a779f58177011f891",
+      "mode": "100644",
+      "bytes": 2167
+    },
+    {
+      "path": "cskd/models/layers/patch_embed.py",
+      "sha": "6a7facefaeb4c13fa1d94c3ffafb4c92bf3eb220",
+      "mode": "100644",
+      "bytes": 1490
+    },
+    {
+      "path": "cskd/models/layers/pool2d_same.py",
+      "sha": "4c2a1c44713e552be850865ada9623a1c3b1d836",
+      "mode": "100644",
+      "bytes": 3045
+    },
+    {
+      "path": "cskd/models/layers/selective_kernel.py",
+      "sha": "1aeb92945e7472fa4a6e01ac55bcb5c7312e15b6",
+      "mode": "100644",
+      "bytes": 5349
+    },
+    {
+      "path": "cskd/models/layers/separable_conv.py",
+      "sha": "1ddcb4e62409492f898ab963027a9c2229b72f64",
+      "mode": "100644",
+      "bytes": 2528
+    },
+    {
+      "path": "cskd/models/layers/space_to_depth.py",
+      "sha": "a7e8e0b2a486d51fe3e4ab0472d89b7f1b92e1dc",
+      "mode": "100644",
+      "bytes": 1750
+    },
+    {
+      "path": "cskd/models/layers/split_attn.py",
+      "sha": "dde601befa933727e169d9b84b035cf1f035e67c",
+      "mode": "100644",
+      "bytes": 3085
+    },
+    {
+      "path": "cskd/models/layers/split_batchnorm.py",
+      "sha": "830781b335161f8d6dd74c9458070bb1fa88a918",
+      "mode": "100644",
+      "bytes": 3441
+    },
+    {
+      "path": "cskd/models/layers/squeeze_excite.py",
+      "sha": "e5da29ef166de27705cc160f729b6e3b45061c59",
+      "mode": "100644",
+      "bytes": 3018
+    },
+    {
+      "path": "cskd/models/layers/std_conv.py",
+      "sha": "d896ba5c2f7f517d6ce0508d789a516e7bfb4cf1",
+      "mode": "100644",
+      "bytes": 5887
+    },
+    {
+      "path": "cskd/models/layers/test_time_pool.py",
+      "sha": "98c0bf53a74eb954a25b96d84712ef974eb8ea3b",
+      "mode": "100644",
+      "bytes": 1995
+    },
+    {
+      "path": "cskd/models/layers/trace_utils.py",
+      "sha": "83970729e628b525d24162f5df37ee5bc253438f",
+      "mode": "100644",
+      "bytes": 335
+    },
+    {
+      "path": "cskd/models/layers/weight_init.py",
+      "sha": "305a2fd067e7104e58b9b5ff70d96e89a06050af",
+      "mode": "100644",
+      "bytes": 3324
+    },
+    {
+      "path": "cskd/models/levit.py",
+      "sha": "4f400fd126bf0cfd39e54c20b11e13740a866c27",
+      "mode": "100644",
+      "bytes": 21163
+    },
+    {
+      "path": "cskd/models/mlp_mixer.py",
+      "sha": "727b655bfdc12b96ef57b82e97efc3dde91fdb2f",
+      "mode": "100644",
+      "bytes": 26042
+    },
+    {
+      "path": "cskd/models/mobilenetv3.py",
+      "sha": "4ab4568d57f6a1aea4b1b8217847cbdf0e4a7312",
+      "mode": "100644",
+      "bytes": 26586
+    },
+    {
+      "path": "cskd/models/nasnet.py",
+      "sha": "2afe82c3f374dd4790bc940289c8e3794497fbbc",
+      "mode": "100644",
+      "bytes": 25944
+    },
+    {
+      "path": "cskd/models/nest.py",
+      "sha": "22cf609916393761380575da8844b6780a6adf26",
+      "mode": "100644",
+      "bytes": 19521
+    },
+    {
+      "path": "cskd/models/nfnet.py",
+      "sha": "973cbd667a7e745a28f7f543d80885034163d03d",
+      "mode": "100644",
+      "bytes": 41006
+    },
+    {
+      "path": "cskd/models/pit.py",
+      "sha": "460824e2d65ae403caea62c4fe8ac48a2a0f78e9",
+      "mode": "100644",
+      "bytes": 13037
+    },
+    {
+      "path": "cskd/models/pnasnet.py",
+      "sha": "999181563a40b58c751b2ff56a631ae7508047e9",
+      "mode": "100644",
+      "bytes": 14961
+    },
+    {
+      "path": "cskd/models/pruned/ecaresnet101d_pruned.txt",
+      "sha": "2589b2f9dd3f0d1e02e1d5ddc1fbcd5c143e02c6",
+      "mode": "100644",
+      "bytes": 8734
+    },
+    {
+      "path": "cskd/models/pruned/ecaresnet50d_pruned.txt",
+      "sha": "9a8b2bf50e0631dce74d66a1a98e26cae10572a7",
+      "mode": "100644",
+      "bytes": 4520
+    },
+    {
+      "path": "cskd/models/pruned/efficientnet_b1_pruned.txt",
+      "sha": "0972b527612b283fd242cc5eaeb6e767ea106c66",
+      "mode": "100644",
+      "bytes": 18596
+    },
+    {
+      "path": "cskd/models/pruned/efficientnet_b2_pruned.txt",
+      "sha": "6e3fadee3e9f92eaade96afd8691a5e4437551ee",
+      "mode": "100644",
+      "bytes": 18676
+    },
+    {
+      "path": "cskd/models/pruned/efficientnet_b3_pruned.txt",
+      "sha": "489781736de08e5cf40bf76528a735fff4a3f61c",
+      "mode": "100644",
+      "bytes": 21133
+    },
+    {
+      "path": "cskd/models/registry.py",
+      "sha": "f92219b218228baf09ef7ee596c0b1f360347d47",
+      "mode": "100644",
+      "bytes": 5680
+    },
+    {
+      "path": "cskd/models/regnet.py",
+      "sha": "6ddf03604e5edb00c0839fae59eca0bc4f160221",
+      "mode": "100644",
+      "bytes": 21260
+    },
+    {
+      "path": "cskd/models/res2net.py",
+      "sha": "282baba3b04f7805b16ffeaef55dd2b19b434f0c",
+      "mode": "100644",
+      "bytes": 7865
+    },
+    {
+      "path": "cskd/models/resnest.py",
+      "sha": "31eebd8092a75e949a7592833f00f05c0a5a9be7",
+      "mode": "100644",
+      "bytes": 10092
+    },
+    {
+      "path": "cskd/models/resnet.py",
+      "sha": "8989f3004f2cb5341daf1ce17d6fe264d0b168d5",
+      "mode": "100644",
+      "bytes": 65986
+    },
+    {
+      "path": "cskd/models/resnetv2.py",
+      "sha": "e38eaf5e8d96c7a363c87533bba4c2e353137cdb",
+      "mode": "100644",
+      "bytes": 28274
+    },
+    {
+      "path": "cskd/models/rexnet.py",
+      "sha": "f27ce5d899d7310dd16b7dc6f1a77f2467a12f8c",
+      "mode": "100644",
+      "bytes": 9228
+    },
+    {
+      "path": "cskd/models/selecsls.py",
+      "sha": "1f3379db3da5e5303d9af2c78098b9a5424a5fde",
+      "mode": "100644",
+      "bytes": 13124
+    },
+    {
+      "path": "cskd/models/senet.py",
+      "sha": "3d0ba7b3ee573523523c3af574c835ccdf502a32",
+      "mode": "100644",
+      "bytes": 17642
+    },
+    {
+      "path": "cskd/models/sknet.py",
+      "sha": "4dc2aa534c1c9d27c7a988b72f9c4f5a1f172e95",
+      "mode": "100644",
+      "bytes": 8742
+    },
+    {
+      "path": "cskd/models/swin_transformer.py",
+      "sha": "584d5649443063a86aef5c78e133cd686efd92c4",
+      "mode": "100644",
+      "bytes": 27372
+    },
+    {
+      "path": "cskd/models/tnt.py",
+      "sha": "d52f9ce6d21ca80e6229a456b0817e13f6ad2b10",
+      "mode": "100644",
+      "bytes": 11209
+    },
+    {
+      "path": "cskd/models/tresnet.py",
+      "sha": "372bfb7bc0ce89241121f8b85ea928f376af8bd5",
+      "mode": "100644",
+      "bytes": 11596
+    },
+    {
+      "path": "cskd/models/twins.py",
+      "sha": "67a939d4aab022e8ed4ce6403c53f33b49aab618",
+      "mode": "100644",
+      "bytes": 17346
+    },
+    {
+      "path": "cskd/models/vgg.py",
+      "sha": "ccaa21da6fc621d3039f1a70186c2d005dc61a4f",
+      "mode": "100644",
+      "bytes": 10455
+    },
+    {
+      "path": "cskd/models/visformer.py",
+      "sha": "62f77304809869ca35f16455690089bae6d29e8e",
+      "mode": "100644",
+      "bytes": 16086
+    },
+    {
+      "path": "cskd/models/vision_transformer.py",
+      "sha": "6f7ba4128b2ee994c22c28bcc01f9269c0d7774c",
+      "mode": "100644",
+      "bytes": 51414
+    },
+    {
+      "path": "cskd/models/vision_transformer_hybrid.py",
+      "sha": "d46297efccfe39b50a867024b8672c2149f6e558",
+      "mode": "100644",
+      "bytes": 16099
+    },
+    {
+      "path": "cskd/models/vovnet.py",
+      "sha": "ec5b3e81608b05c54b4e3725b1838d8395aa33ca",
+      "mode": "100644",
+      "bytes": 13845
+    },
+    {
+      "path": "cskd/models/xception.py",
+      "sha": "86f558cb5b2b890ef74d11c99eea50c33eff653e",
+      "mode": "100644",
+      "bytes": 7388
+    },
+    {
+      "path": "cskd/models/xception_aligned.py",
+      "sha": "ea7f5c05e06e0e1962074b0dffae2bdb731d2bb6",
+      "mode": "100644",
+      "bytes": 8948
+    },
+    {
+      "path": "cskd/models/xcit.py",
+      "sha": "9ad162ede825a947ec3e881b98b0515dcacad2a0",
+      "mode": "100644",
+      "bytes": 35892
+    },
+    {
+      "path": "cskd/sampler.py",
+      "sha": "becdfe9b18da50d33811150541ccb5d06c4191bb",
+      "mode": "100644",
+      "bytes": 2626
+    },
+    {
+      "path": "cskd/transform.py",
+      "sha": "29a65d1a393134806234643af80c140bcba0b732",
+      "mode": "100644",
+      "bytes": 3694
+    },
+    {
+      "path": "cskd/utils.py",
+      "sha": "e9b8014b18d85ad3bc1e21d86dbb4a12bc0c5a90",
+      "mode": "100644",
+      "bytes": 2653
+    },
+    {
+      "path": "main.py",
+      "sha": "839e336c74e33ba39bd949778710c6dc21996061",
+      "mode": "100644",
+      "bytes": 18059
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "6e725fdd04b4cdaae6dd90d37d8bf9ac6a9a7cbf",
+      "mode": "100644",
+      "bytes": 51
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/Zzzzz1/CSKD
+Resolved source: https://github.com/Zzzzz1/CSKD
+Imported upstream SHA: fa0d8b8d922f4914d7d82feaded69845d21e47b4
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
