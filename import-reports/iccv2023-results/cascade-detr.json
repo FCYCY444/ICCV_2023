@@ -1,0 +1,366 @@
+{
+  "folder": "cascade-detr",
+  "repo": "SysCV/cascade-detr",
+  "resolved_repo": "SysCV/cascade-detr",
+  "status": "imported",
+  "upstream_commit": "709ee71eba5014aa5a76cc70563f15cc418983dc",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bccfc530189c49ce997abd7f25463464bcd932795e2481ffea16e344a45d1d3f",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 57,
+  "code_file_count": 53,
+  "source_bytes": 474518,
+  "example_file": "cascade_dn_detr/engine.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "47434ac57f1157fa9021a166000f3f2cce57fba5",
+      "mode": "100644",
+      "bytes": 5405
+    },
+    {
+      "path": "cascade_dn_detr/README.md",
+      "sha": "f8a79e97dcd316fc408f1dd0932b882ee0e17432",
+      "mode": "100644",
+      "bytes": 4185
+    },
+    {
+      "path": "cascade_dn_detr/datasets/__init__.py",
+      "sha": "6a3f5b0b94fd6342747fb49894e40549318ac320",
+      "mode": "100644",
+      "bytes": 574
+    },
+    {
+      "path": "cascade_dn_detr/datasets/coco.py",
+      "sha": "487aa6ac7970dca77eabf774e0ff416cc82a2aa7",
+      "mode": "100644",
+      "bytes": 11414
+    },
+    {
+      "path": "cascade_dn_detr/datasets/coco_eval.py",
+      "sha": "3afa5e075113902cfc990715eb2606ee8c04da08",
+      "mode": "100644",
+      "bytes": 9277
+    },
+    {
+      "path": "cascade_dn_detr/datasets/random_crop.py",
+      "sha": "a23d936048e073423dd176f76607e9fc2b35bb48",
+      "mode": "100644",
+      "bytes": 5246
+    },
+    {
+      "path": "cascade_dn_detr/datasets/sltransform.py",
+      "sha": "cfce0528e6b876a90f33a54f1be0271d15fe1c6d",
+      "mode": "100644",
+      "bytes": 7998
+    },
+    {
+      "path": "cascade_dn_detr/datasets/transforms.py",
+      "sha": "e5ae4c06d32998bd775974627c49be40d5e1f08d",
+      "mode": "100644",
+      "bytes": 8757
+    },
+    {
+      "path": "cascade_dn_detr/engine.py",
+      "sha": "4195f1b5a443251feb66c9bfd6b4c76a529b4c1d",
+      "mode": "100644",
+      "bytes": 11032
+    },
+    {
+      "path": "cascade_dn_detr/main.py",
+      "sha": "09630809023c25d57c6d17ea5d987fa8a5f36ea3",
+      "mode": "100644",
+      "bytes": 20207
+    },
+    {
+      "path": "cascade_dn_detr/models/__init__.py",
+      "sha": "fb5e5cba0f817e28daea917b8e7d15aa8c9ef511",
+      "mode": "100644",
+      "bytes": 336
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/__init__.py",
+      "sha": "3346ffa1f15c9f81aba2383ee29fb3cfd7c36fab",
+      "mode": "100644",
+      "bytes": 558
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/attention.py",
+      "sha": "d5b50b8f1e56ed21c796640ecf63e7c99b6d6566",
+      "mode": "100644",
+      "bytes": 20304
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/attention_blank.py",
+      "sha": "e2809fca19cff6f34ef501b578a772e4018e20b5",
+      "mode": "100644",
+      "bytes": 20244
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/backbone.py",
+      "sha": "59dd77793f00eee95c70155a5c392b8b9435b99b",
+      "mode": "100644",
+      "bytes": 5953
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/cascade_dn_detr.py",
+      "sha": "beea947b944cc363aac45a839495876d95743861",
+      "mode": "100644",
+      "bytes": 31099
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/deformable_transformer.py",
+      "sha": "f4ae219f5ce759824d5a327ad3d6943b5eb33c64",
+      "mode": "100644",
+      "bytes": 18512
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/dn_components.py",
+      "sha": "5de9e17296f6ef0bbdbe9bb688a109ed54adde85",
+      "mode": "100644",
+      "bytes": 15346
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/hook_refpoint.py",
+      "sha": "1a85244b766406d17ac83a3e98f58e4d0b8a50c3",
+      "mode": "100644",
+      "bytes": 676
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/matcher.py",
+      "sha": "40a4a127fbc3d3b60e084c108be9d5b62dc1ae9a",
+      "mode": "100644",
+      "bytes": 5104
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/multi_scale_transformer.py",
+      "sha": "bfc2c69aaef190dcb815b681a0674b4b3d1cf8f0",
+      "mode": "100644",
+      "bytes": 8738
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/make.sh",
+      "sha": "eae08d075c2424214b9ddf616c5ad05c29ac724a",
+      "mode": "100644",
+      "bytes": 660
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/modules/ms_deform_attn.py",
+      "sha": "663d64a3d2c33f56474b1f01ce7b1162f4966986",
+      "mode": "100644",
+      "bytes": 6270
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/setup.py",
+      "sha": "049f9232ba48996518ccd76df4cf39c8ed14791e",
+      "mode": "100644",
+      "bytes": 2596
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "e1bf854de1f3860d20b6fef5c1a17817c268e70a",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "81b7b58a3d9502bbb684dc84687a526dedf94cae",
+      "mode": "100644",
+      "bytes": 1139
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "d6d583647cce987196d5ad1968a8a365a379e774",
+      "mode": "100644",
+      "bytes": 7316
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "c7ae53f99c820ce6193b608ad344550348a0b42c",
+      "mode": "100644",
+      "bytes": 1140
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/ms_deform_attn.h",
+      "sha": "ac0ef2ec25f7d0ee51ca2d807b159ddf85652017",
+      "mode": "100644",
+      "bytes": 1838
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/src/vision.cpp",
+      "sha": "2201f63a51dca16d0b31148ed2c9e8e47ec15bdc",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/ops/test.py",
+      "sha": "8dbf6d5547d131f01a8c5c28b76557bd27a9334b",
+      "mode": "100644",
+      "bytes": 4087
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/position_encoding.py",
+      "sha": "b2feb0ebae060a7896b54ac2e49abc437e6e1711",
+      "mode": "100644",
+      "bytes": 5933
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/segmentation.py",
+      "sha": "60c4c1952b673b3e7bc786f8e84e6c2a0deedc21",
+      "mode": "100644",
+      "bytes": 16009
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/swin_transformer.py",
+      "sha": "0edfda7f5ba995aa78729501f3f834234fa1eb71",
+      "mode": "100644",
+      "bytes": 28387
+    },
+    {
+      "path": "cascade_dn_detr/models/cascade_dn_detr/transformer.py",
+      "sha": "dfe58a9aad65bb18b2636df3da09ce8bdfd22d25",
+      "mode": "100644",
+      "bytes": 27172
+    },
+    {
+      "path": "cascade_dn_detr/test.sh",
+      "sha": "3d5e6339aff96007201143dcb33a2dbb3685ea10",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "cascade_dn_detr/train.sh",
+      "sha": "3f85a87dbb5680bd6bd862252290555cf1c3fae7",
+      "mode": "100644",
+      "bytes": 547
+    },
+    {
+      "path": "cascade_dn_detr/util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "cascade_dn_detr/util/box_loss.py",
+      "sha": "bf7c7e527723cf3e0d58f5c944e69e264ecd392c",
+      "mode": "100644",
+      "bytes": 3884
+    },
+    {
+      "path": "cascade_dn_detr/util/box_ops.py",
+      "sha": "0d8e29aedcb747393e7348d0c6aaf8a6dbe5d7c9",
+      "mode": "100644",
+      "bytes": 3924
+    },
+    {
+      "path": "cascade_dn_detr/util/get_param_dicts.py",
+      "sha": "bf42d9f1f61fd5e4f6b50889026c608557042759",
+      "mode": "100644",
+      "bytes": 3315
+    },
+    {
+      "path": "cascade_dn_detr/util/hostlist.py",
+      "sha": "592b03270b3783ef723855d0820353b9520be93b",
+      "mode": "100644",
+      "bytes": 1275
+    },
+    {
+      "path": "cascade_dn_detr/util/logger.py",
+      "sha": "2052a5c2ba18dee1d8d9237e21ba9d2f49f78f23",
+      "mode": "100644",
+      "bytes": 3316
+    },
+    {
+      "path": "cascade_dn_detr/util/misc.py",
+      "sha": "3affc674c0fee76b33a956bc9055b4e78bd4aaed",
+      "mode": "100644",
+      "bytes": 19879
+    },
+    {
+      "path": "cascade_dn_detr/util/plot_utils.py",
+      "sha": "af67acd9f7a3ad7ec61908adfa2c67acb734ca08",
+      "mode": "100644",
+      "bytes": 4658
+    },
+    {
+      "path": "cascade_dn_detr/util/slconfig.py",
+      "sha": "fe8132ae67a35e4597a6f83d5671a99bd108e789",
+      "mode": "100644",
+      "bytes": 14596
+    },
+    {
+      "path": "cascade_dn_detr/util/slio.py",
+      "sha": "8b8f4dad2441b8352ab7311dbf16019515441331",
+      "mode": "100644",
+      "bytes": 5402
+    },
+    {
+      "path": "cascade_dn_detr/util/time_counter.py",
+      "sha": "19dc2e640bb0f19e686a5078d8e4d7db7ddaad96",
+      "mode": "100644",
+      "bytes": 1572
+    },
+    {
+      "path": "cascade_dn_detr/util/utils.py",
+      "sha": "7547c3b6c4eb412bed1f172b27c91c09231cb7c8",
+      "mode": "100644",
+      "bytes": 13342
+    },
+    {
+      "path": "cascade_dn_detr/util/vis_utils.py",
+      "sha": "8c90906862a92680271c233696b053d78287108e",
+      "mode": "100644",
+      "bytes": 3039
+    },
+    {
+      "path": "cascade_dn_detr/util/visualizer.py",
+      "sha": "813418b1547bafecb4b33d9f8dd2f5b480527851",
+      "mode": "100644",
+      "bytes": 8740
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "9cb0b6134bea1af51f609a543c8fea305beb77b2",
+      "mode": "100644",
+      "bytes": 234
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
