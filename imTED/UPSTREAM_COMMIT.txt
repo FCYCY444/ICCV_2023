@@ -1,0 +1,6 @@
+Original source: https://github.com/LiewFeng/imTED
+Resolved source: https://github.com/LiewFeng/imTED
+Imported upstream SHA: 3f5e927bc747925ab6973d9ee801e15e1d53fe89
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
