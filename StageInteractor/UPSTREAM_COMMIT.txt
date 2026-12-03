@@ -1,0 +1,6 @@
+Original source: https://github.com/MCG-NJU/StageInteractor
+Resolved source: https://github.com/MCG-NJU/StageInteractor
+Imported upstream SHA: 477aa15af58c8d9857a37c48bb017b118f1b07d1
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
