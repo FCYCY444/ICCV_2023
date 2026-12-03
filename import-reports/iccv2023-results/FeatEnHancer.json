@@ -1,0 +1,306 @@
+{
+  "folder": "FeatEnHancer",
+  "repo": "khurramHashmi/FeatEnHancer",
+  "resolved_repo": "khurramHashmi/FeatEnHancer",
+  "status": "imported",
+  "upstream_commit": "33da74366d95ebb9b9a94ca85db99ea94f844308",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "2110d773b2ed4c59e85b00ea281484cac0420487d54213b193af02e6e8ca461d",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-ND-4.0",
+  "source_file_count": 47,
+  "code_file_count": 30,
+  "source_bytes": 6348763,
+  "example_file": "low-light-object-detection-detectron2/train_darkface.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "57abea1ebca60de7fbd13b4069eed1769b8b826e",
+      "mode": "100644",
+      "bytes": 3084
+    },
+    {
+      "path": "LICENSE",
+      "sha": "9d8a2ea650c1f5fa3d159484fe14903e9b4ebd0b",
+      "mode": "100644",
+      "bytes": 17527
+    },
+    {
+      "path": "README.md",
+      "sha": "e47ebafb6b1606c4c6ff91bbbc34d81480741b18",
+      "mode": "100644",
+      "bytes": 4861
+    },
+    {
+      "path": "docs/assets/Exdark-Gif.gif",
+      "sha": "0c2d16760ba64c60c7103a74e3dc25c58d45daae",
+      "mode": "100644",
+      "bytes": 384949
+    },
+    {
+      "path": "docs/assets/enhanced_representation.gif",
+      "sha": "70a1ba3825cf11d8b7cd2a9797364a5c35a97b52",
+      "mode": "100644",
+      "bytes": 2785295
+    },
+    {
+      "path": "docs/assets/featenhancer.jpg",
+      "sha": "c29080691aed6bf867ab30d05aca879866bf70ba",
+      "mode": "100644",
+      "bytes": 218027
+    },
+    {
+      "path": "docs/assets/featenhancer.pdf",
+      "sha": "a9a31943872b5b5782e04f77b9a33a0945e7028f",
+      "mode": "100644",
+      "bytes": 1043687
+    },
+    {
+      "path": "docs/index.html",
+      "sha": "359924b8754a879d71d440992205cd4f4ef8ca14",
+      "mode": "100644",
+      "bytes": 9077
+    },
+    {
+      "path": "docs/static/css/bulma-carousel.min.css",
+      "sha": "4d4b7d103e0013f64e4dedd2ad0b2947cc0d11a5",
+      "mode": "100644",
+      "bytes": 3645
+    },
+    {
+      "path": "docs/static/css/bulma-slider.min.css",
+      "sha": "09b4aeb2fb19d7d883a0b01cb1982cb382992f95",
+      "mode": "100644",
+      "bytes": 13782
+    },
+    {
+      "path": "docs/static/css/bulma.css.map.txt",
+      "sha": "ed3a9d377ba3c30e6eb8b2a35e08e8dc814a0725",
+      "mode": "100644",
+      "bytes": 96528
+    },
+    {
+      "path": "docs/static/css/bulma.min.css",
+      "sha": "a807a314caa0df0ddccacd6b732d83f5ffde7a89",
+      "mode": "100644",
+      "bytes": 204030
+    },
+    {
+      "path": "docs/static/css/fontawesome.all.min.css",
+      "sha": "656a50745f7224b3eca827869677851c705b26c9",
+      "mode": "100644",
+      "bytes": 59344
+    },
+    {
+      "path": "docs/static/css/index.css",
+      "sha": "21076ef552588e5831c9e503067762142cb7c9c0",
+      "mode": "100644",
+      "bytes": 2118
+    },
+    {
+      "path": "docs/static/js/bulma-carousel.js",
+      "sha": "229edba242bb190698662cdce6bdacde9f0769fe",
+      "mode": "100644",
+      "bytes": 82823
+    },
+    {
+      "path": "docs/static/js/bulma-carousel.min.js",
+      "sha": "5fff0695f00cf9da60dd87aa72c51367b00e92ff",
+      "mode": "100644",
+      "bytes": 40723
+    },
+    {
+      "path": "docs/static/js/bulma-slider.js",
+      "sha": "c6718de5c5ae59d2c22141a147f5afba41af9cbb",
+      "mode": "100644",
+      "bytes": 16404
+    },
+    {
+      "path": "docs/static/js/bulma-slider.min.js",
+      "sha": "7e62685763cf7668cfa8857fac0b27af2c277286",
+      "mode": "100644",
+      "bytes": 6926
+    },
+    {
+      "path": "docs/static/js/fontawesome.all.min.js",
+      "sha": "9ee22fdb7753983bae3986b2436bdd167730cd5b",
+      "mode": "100644",
+      "bytes": 1194960
+    },
+    {
+      "path": "docs/static/js/index.js",
+      "sha": "0ca22354a79e9c16a553b44362db1979f190a4ef",
+      "mode": "100644",
+      "bytes": 2381
+    },
+    {
+      "path": "low-light-object-detection-detectron2/README.md",
+      "sha": "d0fbb595f36ce527e7da4015082b041f4a2b7c6b",
+      "mode": "100644",
+      "bytes": 1504
+    },
+    {
+      "path": "low-light-object-detection-detectron2/configs/darkface_config.yaml",
+      "sha": "f3af48b0305a112e83a29f8a08d780ba61604760",
+      "mode": "100644",
+      "bytes": 7093
+    },
+    {
+      "path": "low-light-object-detection-detectron2/configs/exdark_config.yaml",
+      "sha": "291a8672107b604e19df749bc4b91a4407b05d1b",
+      "mode": "100644",
+      "bytes": 7137
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/__init__.py",
+      "sha": "b0e7cf273433527980113ee57208c41a8b4b2d75",
+      "mode": "100644",
+      "bytes": 337
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/config.py",
+      "sha": "1709132dca276bced08651121ae5b27ba4071e69",
+      "mode": "100644",
+      "bytes": 2711
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/dataset_mapper.py",
+      "sha": "f8aaca4d92e8ab13059019574dc17af9b76a5c45",
+      "mode": "100644",
+      "bytes": 4881
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/dense_heads/__init__.py",
+      "sha": "31411953e2b612a625b1c9f762484fa395a5e5e9",
+      "mode": "100644",
+      "bytes": 186
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/dense_heads/qgn_head.py",
+      "sha": "6a8c18b5c6b1b246b755bafbecda3b5b9383087b",
+      "mode": "100644",
+      "bytes": 20135
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/detector.py",
+      "sha": "179a7ae5f18fd42d6e4951fc49db94616ae86a81",
+      "mode": "100644",
+      "bytes": 12332
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/featenhancer/__init__.py",
+      "sha": "797f1a793c500b120b2850c086bb8cb056c371df",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/featenhancer/feat_enhancer.py",
+      "sha": "1858fa5cdd254bec23df24ca6554e494a6d990aa",
+      "mode": "100644",
+      "bytes": 8782
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/head.py",
+      "sha": "14270b0e85097e17a408a456c2292745875e4160",
+      "mode": "100644",
+      "bytes": 19637
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/loss.py",
+      "sha": "9603a3977cdeb55e3db5a7c176b72fe546ef598f",
+      "mode": "100644",
+      "bytes": 13198
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/test_time_augmentation.py",
+      "sha": "b94c401bf58979b138b439e6a859e19373282a77",
+      "mode": "100644",
+      "bytes": 10674
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/util/box_ops.py",
+      "sha": "9c088e5bacc88ff7217fc971f5db889f5bb45b39",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/util/colormap.py",
+      "sha": "8089b041de17dedd6997d21195848b0a172424b5",
+      "mode": "100644",
+      "bytes": 4731
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/util/misc.py",
+      "sha": "0251058c1b51719c271ec3cea3a058ad59bf0f58",
+      "mode": "100644",
+      "bytes": 16960
+    },
+    {
+      "path": "low-light-object-detection-detectron2/queryrcnn/util/plot_utils.py",
+      "sha": "0f24bed0d3fe4624aeb231ddd02633f2e58e4bff",
+      "mode": "100644",
+      "bytes": 4514
+    },
+    {
+      "path": "low-light-object-detection-detectron2/test_darkface.py",
+      "sha": "d33f79dc45bd8e3e6d515dbe146a09e33ce3c962",
+      "mode": "100644",
+      "bytes": 5014
+    },
+    {
+      "path": "low-light-object-detection-detectron2/test_darkface.sh",
+      "sha": "7831c1a26db0aa5ad4cc360883955aaf1854551e",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "low-light-object-detection-detectron2/test_exdark.py",
+      "sha": "4e995668fde13178ab6f3eec09b11dd867302e1f",
+      "mode": "100644",
+      "bytes": 5083
+    },
+    {
+      "path": "low-light-object-detection-detectron2/test_exdark.sh",
+      "sha": "e0b891ec93dd2ea6f2f4fcaca99835119c85679c",
+      "mode": "100644",
+      "bytes": 118
+    },
+    {
+      "path": "low-light-object-detection-detectron2/train_darkface.py",
+      "sha": "cb3ee1f2c3d77c58b5164cc026a15d2d13836ecb",
+      "mode": "100644",
+      "bytes": 5229
+    },
+    {
+      "path": "low-light-object-detection-detectron2/train_darkface.sh",
+      "sha": "fd8492d1b2ad094b8e8bcfdbb25c27a6c211c551",
+      "mode": "100644",
+      "bytes": 82
+    },
+    {
+      "path": "low-light-object-detection-detectron2/train_exdark.py",
+      "sha": "38ff947f60acc146395913bce7f3cc6b60c12034",
+      "mode": "100644",
+      "bytes": 5303
+    },
+    {
+      "path": "low-light-object-detection-detectron2/train_exdark.sh",
+      "sha": "1d4eeca6882548c70942c27cb2d19b9b61678dfe",
+      "mode": "100644",
+      "bytes": 79
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

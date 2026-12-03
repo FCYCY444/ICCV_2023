@@ -1,0 +1,6 @@
+Original source: https://github.com/khurramHashmi/FeatEnHancer
+Resolved source: https://github.com/khurramHashmi/FeatEnHancer
+Imported upstream SHA: 33da74366d95ebb9b9a94ca85db99ea94f844308
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
