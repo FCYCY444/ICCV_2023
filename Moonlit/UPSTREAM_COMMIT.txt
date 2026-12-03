@@ -1,0 +1,6 @@
+Original source: https://github.com/microsoft/Moonlit
+Resolved source: https://github.com/microsoft/Moonlit
+Imported upstream SHA: 348a402c00bfef07e97d969361606223556da6de
+Branch: main
+Scope: SpaceEvo
+Snapshot checked on: 2026-12-03
