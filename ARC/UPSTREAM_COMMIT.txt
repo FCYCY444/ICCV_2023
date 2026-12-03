@@ -1,0 +1,6 @@
+Original source: https://github.com/LeapLabTHU/ARC
+Resolved source: https://github.com/LeapLabTHU/ARC
+Imported upstream SHA: 382fcdb616d544c63e73d22c3cf3a429f06bd1eb
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
