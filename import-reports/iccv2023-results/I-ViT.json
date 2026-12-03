@@ -1,0 +1,180 @@
+{
+  "folder": "I-ViT",
+  "repo": "zkkli/I-ViT",
+  "resolved_repo": "zkkli/I-ViT",
+  "status": "imported",
+  "upstream_commit": "380ba99144e7dedf428477826a6b3060bf9b85d2",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "ff98abdc791eaccf0fb3dad514770840c815adc271fd88988519962aeb840db0",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 26,
+  "code_file_count": 22,
+  "source_bytes": 384961,
+  "example_file": "quant_train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "c91a6962d772897d6592ac92eb969cc19e32dc42",
+      "mode": "100644",
+      "bytes": 2453
+    },
+    {
+      "path": "TVM_benchmark/README.md",
+      "sha": "247bcf6542509d52ff2f270ef7e7417712ce4a61",
+      "mode": "100644",
+      "bytes": 1988
+    },
+    {
+      "path": "TVM_benchmark/convert_model.py",
+      "sha": "88e39e03a41bfd001a79fe9a480dd93c6c3bd04a",
+      "mode": "100644",
+      "bytes": 8576
+    },
+    {
+      "path": "TVM_benchmark/evaluate_accuracy.py",
+      "sha": "85a0e0d2e950c63e598215bf8bd7750130213145",
+      "mode": "100644",
+      "bytes": 3226
+    },
+    {
+      "path": "TVM_benchmark/evaluate_latency.py",
+      "sha": "cfec9a1ab69bb0ad8f325ef411bc250ecd34f1df",
+      "mode": "100644",
+      "bytes": 3170
+    },
+    {
+      "path": "TVM_benchmark/models/build_model.py",
+      "sha": "b6f22e7ffe190a1a5bd2642ff19fc3539ef17268",
+      "mode": "100644",
+      "bytes": 2285
+    },
+    {
+      "path": "TVM_benchmark/models/layers.py",
+      "sha": "5ec7fb9106e5aee97b9253fbeb5c54c380951a58",
+      "mode": "100644",
+      "bytes": 13420
+    },
+    {
+      "path": "TVM_benchmark/models/quantized_vit.py",
+      "sha": "92aa3fade48eb3ef143d16e924148f9e8915febf",
+      "mode": "100644",
+      "bytes": 11517
+    },
+    {
+      "path": "TVM_benchmark/models/utils.py",
+      "sha": "25d61ba52f559ce07a64a69a4244c6e3e278fd7d",
+      "mode": "100644",
+      "bytes": 6318
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "25cbccd1184e82c75bbd2244cb1c816930731f1b",
+      "mode": "100644",
+      "bytes": 113
+    },
+    {
+      "path": "models/layers_quant.py",
+      "sha": "a2d45d41792542413c11b063b2979c514889b03d",
+      "mode": "100644",
+      "bytes": 7209
+    },
+    {
+      "path": "models/model_utils.py",
+      "sha": "a24bb2af95216efa4205c41717488eb32c06b525",
+      "mode": "100644",
+      "bytes": 1156
+    },
+    {
+      "path": "models/quantization_utils/__init__.py",
+      "sha": "4f263083ce8668935d6cecafd873e017e9654d18",
+      "mode": "100644",
+      "bytes": 109
+    },
+    {
+      "path": "models/quantization_utils/quant_modules.py",
+      "sha": "5638992d650e0d573e4e33d4946f9503ef01cc5d",
+      "mode": "100644",
+      "bytes": 18453
+    },
+    {
+      "path": "models/quantization_utils/quant_utils.py",
+      "sha": "33a4c0b9e52738bf51cd07144ae3a3763ca4e6e0",
+      "mode": "100644",
+      "bytes": 8794
+    },
+    {
+      "path": "models/swin_quant.py",
+      "sha": "3e0862c0b1cfb0524cfd68efd71d795a0459dce4",
+      "mode": "100644",
+      "bytes": 26293
+    },
+    {
+      "path": "models/utils.py",
+      "sha": "fc3daaf5e0ca6b13878c88e331f627a2df8b5be7",
+      "mode": "100644",
+      "bytes": 8387
+    },
+    {
+      "path": "models/vit_quant.py",
+      "sha": "3174ffccd76f2dde01d437a51deee9cb6d73f342",
+      "mode": "100644",
+      "bytes": 12825
+    },
+    {
+      "path": "overview.png",
+      "sha": "ba67736bc37866305383ce8ead863f5cdb77b54a",
+      "mode": "100644",
+      "bytes": 203887
+    },
+    {
+      "path": "quant_train.py",
+      "sha": "6fdd8bf8e25a96b79415d17581efa3160a9bcc24",
+      "mode": "100644",
+      "bytes": 16678
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "ef65ed5f6f4b92f4ca04eb9fd0795d5f42b5ee62",
+      "mode": "100644",
+      "bytes": 74
+    },
+    {
+      "path": "utils/data_utils.py",
+      "sha": "a9fe2a4bb5ece565a578a87f7a64d8862a3d6796",
+      "mode": "100644",
+      "bytes": 3064
+    },
+    {
+      "path": "utils/samplers.py",
+      "sha": "1c403e48a6111b04f200ebc2230176b38c2c565d",
+      "mode": "100644",
+      "bytes": 2679
+    },
+    {
+      "path": "utils/train_utils.py",
+      "sha": "4e467b02d660c713f170a311d038797208d392e3",
+      "mode": "100644",
+      "bytes": 3629
+    },
+    {
+      "path": "utils/utils.py",
+      "sha": "67af9f0036d2db2d8a1f678b45f51f568ca23adf",
+      "mode": "100644",
+      "bytes": 7301
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

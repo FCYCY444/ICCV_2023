@@ -1,0 +1,6 @@
+Original source: https://github.com/zkkli/I-ViT
+Resolved source: https://github.com/zkkli/I-ViT
+Imported upstream SHA: 380ba99144e7dedf428477826a6b3060bf9b85d2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
