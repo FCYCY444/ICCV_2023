@@ -1,0 +1,6 @@
+Original source: https://github.com/Sense-X/Co-DETR
+Resolved source: https://github.com/Sense-X/Co-DETR
+Imported upstream SHA: 26653521e47157fdd819e764b4bb949057ea9f3b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
