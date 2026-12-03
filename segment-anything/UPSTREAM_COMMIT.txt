@@ -1,0 +1,6 @@
+Original source: https://github.com/facebookresearch/segment-anything
+Resolved source: https://github.com/facebookresearch/segment-anything
+Imported upstream SHA: dca509fe793f601edb92606367a655c15ac00fdf
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
