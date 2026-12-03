@@ -1,0 +1,6 @@
+Original source: https://github.com/mit-han-lab/efficientvit
+Resolved source: https://github.com/mit-han-lab/efficientvit
+Imported upstream SHA: de7d7733cc0329f391b33f1f459271562ec27bd5
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
