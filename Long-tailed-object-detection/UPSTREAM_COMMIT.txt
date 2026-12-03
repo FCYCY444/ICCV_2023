@@ -1,0 +1,6 @@
+Original source: https://github.com/dongnana777/Long-tailed-object-detection
+Resolved source: https://github.com/dongnana777/Long-tailed-object-detection
+Imported upstream SHA: 6609e9d856a5cebaa8188a694c6ba180a0f38609
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
