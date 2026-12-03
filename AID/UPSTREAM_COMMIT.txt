@@ -1,0 +1,6 @@
+Original source: https://github.com/YilongLv/AID
+Resolved source: https://github.com/YilongLv/AID
+Imported upstream SHA: 0edbf3303d3ec25437b29fd4a852cc512c21667a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
