@@ -1,0 +1,6 @@
+Original source: https://github.com/shaunyuan22/CFINet
+Resolved source: https://github.com/shaunyuan22/CFINet
+Imported upstream SHA: 45af342276e883aaacd49e280dba641331786603
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
