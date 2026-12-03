@@ -1,0 +1,204 @@
+{
+  "folder": "DiffusionDet",
+  "repo": "ShoufaChen/DiffusionDet",
+  "resolved_repo": "ShoufaChen/DiffusionDet",
+  "status": "imported",
+  "upstream_commit": "1efb36d4b0b721f2d509bc72656235a94d73ab02",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "c37e8c377aadb9ab9ebc8a7bdc48821eae16442af9bbcf5937ee0229a53c4670",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-4.0",
+  "source_file_count": 30,
+  "code_file_count": 17,
+  "source_bytes": 1092288,
+  "example_file": "demo.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "13163325fc84aa04c4864bebfd2ba92cafd198cf",
+      "mode": "100644",
+      "bytes": 482
+    },
+    {
+      "path": "GETTING_STARTED.md",
+      "sha": "d705df39fe0d4c89791e72621d8be47817a96cd7",
+      "mode": "100644",
+      "bytes": 3923
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b7aecd045caf08d6fbab64d839e447c3146347f7",
+      "mode": "100644",
+      "bytes": 19337
+    },
+    {
+      "path": "README.md",
+      "sha": "a3034a9440e5ac2b2b892151d2184a536d5ce285",
+      "mode": "100644",
+      "bytes": 2251
+    },
+    {
+      "path": "configs/Base-DiffusionDet.yaml",
+      "sha": "54b4a538ae9e9301e281fe4787784112211c79c6",
+      "mode": "100644",
+      "bytes": 1137
+    },
+    {
+      "path": "configs/diffdet.coco.res101.yaml",
+      "sha": "e7bdcb313affd88fb4339706e7db63fd7f2a6374",
+      "mode": "100644",
+      "bytes": 362
+    },
+    {
+      "path": "configs/diffdet.coco.res50.300boxes.yaml",
+      "sha": "408921fef151e071d89a439b7d5badd2be911f78",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "configs/diffdet.coco.res50.yaml",
+      "sha": "e8acf6fbb1215bae5e9965e2f21e065cd00f7b6e",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "configs/diffdet.coco.swinbase.yaml",
+      "sha": "12c91c4d58c8dc2500e9fb099b6a0693117d5dbc",
+      "mode": "100644",
+      "bytes": 469
+    },
+    {
+      "path": "configs/diffdet.lvis.res101.yaml",
+      "sha": "cb14705d611a64a36589bcd3061f5876fbac0b88",
+      "mode": "100644",
+      "bytes": 610
+    },
+    {
+      "path": "configs/diffdet.lvis.res50.yaml",
+      "sha": "68b2d3f1cf93f63e04ad323031ae81856b4076c0",
+      "mode": "100644",
+      "bytes": 633
+    },
+    {
+      "path": "configs/diffdet.lvis.swinbase.yaml",
+      "sha": "f3f25216e1a2d706bd642d4cdc489ef2b819043b",
+      "mode": "100644",
+      "bytes": 718
+    },
+    {
+      "path": "demo.py",
+      "sha": "0a22b3f41283b8bbd90ee13e4a9e01e4b527ddff",
+      "mode": "100644",
+      "bytes": 7431
+    },
+    {
+      "path": "diffusiondet/__init__.py",
+      "sha": "e226a1a49420a64131586927a9be6769def3fbf6",
+      "mode": "100644",
+      "bytes": 521
+    },
+    {
+      "path": "diffusiondet/config.py",
+      "sha": "8b1a970ea2428723fb7db412b4a08fd9ba7ac4f7",
+      "mode": "100644",
+      "bytes": 2540
+    },
+    {
+      "path": "diffusiondet/dataset_mapper.py",
+      "sha": "f7b02b08b3e62cb9bc581cf320f08e121ca79315",
+      "mode": "100644",
+      "bytes": 4683
+    },
+    {
+      "path": "diffusiondet/detector.py",
+      "sha": "f0068c9f4c2e199535f2cb0b004c7535435c7964",
+      "mode": "100644",
+      "bytes": 22934
+    },
+    {
+      "path": "diffusiondet/head.py",
+      "sha": "c9469c2f558f5f49b7486e908ecf41b0ce86e4c7",
+      "mode": "100644",
+      "bytes": 14626
+    },
+    {
+      "path": "diffusiondet/loss.py",
+      "sha": "55ef3a2ad6f1ef6f672769b1201c47c739d955a6",
+      "mode": "100644",
+      "bytes": 23511
+    },
+    {
+      "path": "diffusiondet/predictor.py",
+      "sha": "94489bf3090a7b6343bb1d294526ac460c11e922",
+      "mode": "100644",
+      "bytes": 8112
+    },
+    {
+      "path": "diffusiondet/swintransformer.py",
+      "sha": "0a0726d669c7fdd477428324093e7882de85722d",
+      "mode": "100644",
+      "bytes": 29478
+    },
+    {
+      "path": "diffusiondet/test_time_augmentation.py",
+      "sha": "3bb369b0c4a60badcd490133fe08c1264373cddd",
+      "mode": "100644",
+      "bytes": 10805
+    },
+    {
+      "path": "diffusiondet/util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "diffusiondet/util/box_ops.py",
+      "sha": "9c088e5bacc88ff7217fc971f5db889f5bb45b39",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "diffusiondet/util/colormap.py",
+      "sha": "de6c8a15f52ff5f37885b24d6603982c3de95db6",
+      "mode": "100644",
+      "bytes": 4419
+    },
+    {
+      "path": "diffusiondet/util/misc.py",
+      "sha": "a6035e3246659b8edee15126f7e5e0dcc24727f8",
+      "mode": "100644",
+      "bytes": 15396
+    },
+    {
+      "path": "diffusiondet/util/model_ema.py",
+      "sha": "b3e7bec36d4061915a6ec42da6188061f127479f",
+      "mode": "100644",
+      "bytes": 8477
+    },
+    {
+      "path": "diffusiondet/util/plot_utils.py",
+      "sha": "0f24bed0d3fe4624aeb231ddd02633f2e58e4bff",
+      "mode": "100644",
+      "bytes": 4514
+    },
+    {
+      "path": "teaser.png",
+      "sha": "06504aa051ee37efb6f02e81e4bb65a2da254eee",
+      "mode": "100644",
+      "bytes": 890173
+    },
+    {
+      "path": "train_net.py",
+      "sha": "281368fe213d7d75d07e1ed47ea081b613b093e2",
+      "mode": "100755",
+      "bytes": 11344
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

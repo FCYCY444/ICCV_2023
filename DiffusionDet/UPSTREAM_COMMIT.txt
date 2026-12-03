@@ -1,0 +1,6 @@
+Original source: https://github.com/ShoufaChen/DiffusionDet
+Resolved source: https://github.com/ShoufaChen/DiffusionDet
+Imported upstream SHA: 1efb36d4b0b721f2d509bc72656235a94d73ab02
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
