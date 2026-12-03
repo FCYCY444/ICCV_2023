@@ -1,0 +1,6 @@
+Original source: https://github.com/alibaba/easyrobust
+Resolved source: https://github.com/alibaba/easyrobust
+Imported upstream SHA: c8b6c085b38c6ebbbfde4cbed2cc1fa81dd29927
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
