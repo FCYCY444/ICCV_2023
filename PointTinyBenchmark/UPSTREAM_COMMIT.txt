@@ -1,0 +1,6 @@
+Original source: https://github.com/ucas-vg/PointTinyBenchmark
+Resolved source: https://github.com/ucas-vg/PointTinyBenchmark
+Imported upstream SHA: 9ffa750d5caa16d2841679aa219ed08d625317b2
+Branch: SSD-Det
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
