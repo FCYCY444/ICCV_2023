@@ -1,0 +1,6 @@
+Original source: https://github.com/huawei-noah/noah-research
+Resolved source: https://github.com/huawei-noah/noah-research
+Imported upstream SHA: a0846cc6eef71e79151a867113296ca75a05cc32
+Branch: master
+Scope: Focus-DETR
+Snapshot checked on: 2026-12-03

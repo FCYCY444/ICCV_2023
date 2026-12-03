@@ -1,0 +1,266 @@
+{
+  "folder": "noah-research",
+  "repo": "huawei-noah/noah-research",
+  "resolved_repo": "huawei-noah/noah-research",
+  "status": "imported",
+  "upstream_commit": "a0846cc6eef71e79151a867113296ca75a05cc32",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "4b9f46ea6d5b8cb55e3aefbebdf9bf0c7b7956d141a949177063bfaab8878e15",
+  "scope_paths": [
+    "Focus-DETR"
+  ],
+  "license_label": "Apache-2.0",
+  "source_file_count": 40,
+  "code_file_count": 34,
+  "source_bytes": 512063,
+  "example_file": "Focus-DETR/tools/train_net.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "Focus-DETR/LICENSE",
+      "sha": "8c8c55525ff49c6e29c6365a5d30be9967f6227b",
+      "mode": "100644",
+      "bytes": 11432
+    },
+    {
+      "path": "Focus-DETR/README.md",
+      "sha": "0be30fa3fca056d8fd580fdae60683e7c908ea8d",
+      "mode": "100644",
+      "bytes": 8884
+    },
+    {
+      "path": "Focus-DETR/THIRD PARTY OPEN SOURCE SOFTWARE NOTICE.txt",
+      "sha": "c5afa8d4fa2353212b855b375e363afca6fb1dd6",
+      "mode": "100644",
+      "bytes": 22449
+    },
+    {
+      "path": "Focus-DETR/assets/overview.jpg",
+      "sha": "b26808a28aff8874c126d032315cdea02fc9014b",
+      "mode": "100644",
+      "bytes": 326821
+    },
+    {
+      "path": "Focus-DETR/configs/common/coco_schedule.py",
+      "sha": "8a110a6bec026b9cb67e0b5e1ab4ff6025f8daf9",
+      "mode": "100644",
+      "bytes": 3238
+    },
+    {
+      "path": "Focus-DETR/detrex/data/detr_dataset_mapper.py",
+      "sha": "dde0e76aa402c0dc92704d53bd8dc721a6c9a0bb",
+      "mode": "100644",
+      "bytes": 5274
+    },
+    {
+      "path": "Focus-DETR/detrex/layers/__init__.py",
+      "sha": "c10f0b1e41fb64aed1a89278985150ca5e0dc1c1",
+      "mode": "100644",
+      "bytes": 1458
+    },
+    {
+      "path": "Focus-DETR/detrex/layers/transformer.py",
+      "sha": "818c1b2be5ee8c02b0d71c1ae74620cf4f999a9e",
+      "mode": "100644",
+      "bytes": 19495
+    },
+    {
+      "path": "Focus-DETR/detrex/utils/box_ops.py",
+      "sha": "0d8e29aedcb747393e7348d0c6aaf8a6dbe5d7c9",
+      "mode": "100644",
+      "bytes": 3924
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r101_4scale_12ep.py",
+      "sha": "4250c5bd4731de429e665f7272359b1b0318aa8b",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r101_4scale_24ep.py",
+      "sha": "ab23cb487dfc2fd5e17c2f47058fa3bf7c9f2c64",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r101_4scale_36ep.py",
+      "sha": "f158c14503fdf61509a1cddce89f76fb5e732be1",
+      "mode": "100644",
+      "bytes": 846
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r50_4scale_12ep.py",
+      "sha": "24705509ab5f88a9ce3525991981eabce2ec3807",
+      "mode": "100644",
+      "bytes": 1857
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r50_4scale_24ep.py",
+      "sha": "14bbb7ec6812198db6214aceba486162f10122af",
+      "mode": "100644",
+      "bytes": 1174
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_resnet/focus_detr_r50_4scale_36ep.py",
+      "sha": "8e28b87cf4ba01c55c3d656e215007caedc44b7d",
+      "mode": "100644",
+      "bytes": 829
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_base_224_4scale_36ep.py",
+      "sha": "f61c2d6aab0a4b5d334c891a209235f57ea26c15",
+      "mode": "100644",
+      "bytes": 1982
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_base_384_4scale_36ep.py",
+      "sha": "3540ab0780b58b7fcf98c27e82d91a345a5875c3",
+      "mode": "100644",
+      "bytes": 1983
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_large_384_4scale_36ep.py",
+      "sha": "2552a9f178e6b6a94dc3e3640ccbbc11d70accad",
+      "mode": "100644",
+      "bytes": 1982
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_tiny_224_4scale_12ep.py",
+      "sha": "247e0ca52048d4e0d987d04c54cb4dde5d90ab43",
+      "mode": "100644",
+      "bytes": 1973
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_tiny_224_4scale_22k_12ep.py",
+      "sha": "b9dce428389521dd5c45acb08f5b9eed8e8dc53d",
+      "mode": "100644",
+      "bytes": 1994
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_tiny_224_4scale_22k_36ep.py",
+      "sha": "c1f6907d3ae8f85fcf9d45f2614fc4582eaa4c47",
+      "mode": "100644",
+      "bytes": 1592
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_tiny_224_4scale_24ep.py",
+      "sha": "e7faade4ae657098702e591cf58c47a0f0cd3d79",
+      "mode": "100644",
+      "bytes": 1974
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/focus_detr_swin/focus_detr_swin_tiny_224_4scale_36ep.py",
+      "sha": "0687e51bcc12e64c2344f0c87ad5e845f56d1363",
+      "mode": "100644",
+      "bytes": 1974
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_r50.py",
+      "sha": "c690387c78a07e5743373cb7960e34cf09bbe5f6",
+      "mode": "100644",
+      "bytes": 4020
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_swin_base_384.py",
+      "sha": "563cbf24bbe365f34a3a33b7dc9227520352a50f",
+      "mode": "100644",
+      "bytes": 996
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_swin_large_224.py",
+      "sha": "163934745a0637378b2645cf2d25b7cab9151d0d",
+      "mode": "100644",
+      "bytes": 996
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_swin_large_384.py",
+      "sha": "114cf69d7c6d161ad3c8ea1a9cffaa29b1362bc1",
+      "mode": "100644",
+      "bytes": 997
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_swin_small_224.py",
+      "sha": "5b8fae387acb9d4e3e15718bcfcd3481167a85d5",
+      "mode": "100644",
+      "bytes": 1017
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/models/focus_detr_swin_tiny_224.py",
+      "sha": "5a532315ea1af19623bada38fb3783474697c67c",
+      "mode": "100644",
+      "bytes": 1016
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/timm_example.py",
+      "sha": "326442f429a905e6260f188efddf47394fcc81ae",
+      "mode": "100644",
+      "bytes": 821
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/configs/torchvision_example.py",
+      "sha": "7bbed17e9f8950062b9bb9b860776ee4ceb56e90",
+      "mode": "100644",
+      "bytes": 770
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/__init__.py",
+      "sha": "12c2491b04c07dae693703ece893af958b071653",
+      "mode": "100644",
+      "bytes": 854
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/dn_criterion.py",
+      "sha": "a679339bbd60eae09eab24a5f719ae5b2b1c202c",
+      "mode": "100644",
+      "bytes": 5847
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/focus_detr.py",
+      "sha": "3f4d2ac8332fc5e56e915e6c7795f4106ffc2c77",
+      "mode": "100644",
+      "bytes": 23344
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/focus_detr_transformer.py",
+      "sha": "b9e84a507e86ee398fb8e4225175bfd9011a7f66",
+      "mode": "100644",
+      "bytes": 25171
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/foreground_supervision.py",
+      "sha": "5a61b0e2e06319b61fcaa428f6cf21e5ad4a90bd",
+      "mode": "100644",
+      "bytes": 7491
+    },
+    {
+      "path": "Focus-DETR/projects/focus_detr/modeling/two_stage_criterion.py",
+      "sha": "19ae2075eaf63151d8598ad597bf87fcf6f642ad",
+      "mode": "100644",
+      "bytes": 6153
+    },
+    {
+      "path": "Focus-DETR/tools/train_net.py",
+      "sha": "7492278fd0125f054e86d9986f52f7296b092f34",
+      "mode": "100644",
+      "bytes": 8165
+    },
+    {
+      "path": "README.md",
+      "sha": "7cad6e1b9ee62495821baf0d26373467815f766e",
+      "mode": "100644",
+      "bytes": 626
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
