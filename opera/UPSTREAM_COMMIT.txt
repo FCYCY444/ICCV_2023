@@ -1,0 +1,6 @@
+Original source: https://github.com/hikvision-research/opera
+Resolved source: https://github.com/hikvision-research/opera
+Imported upstream SHA: 91d02651570acf6d33fca3bf2776d5a79d40d215
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

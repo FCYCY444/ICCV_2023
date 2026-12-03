@@ -1,0 +1,607 @@
+{
+  "folder": "opera",
+  "repo": "hikvision-research/opera",
+  "resolved_repo": "hikvision-research/opera",
+  "status": "imported",
+  "upstream_commit": "91d02651570acf6d33fca3bf2776d5a79d40d215",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "8117eeed2a8c985c4c3c6134bbd18f3843728cbcce981e256b08199b721e3a04",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 95,
+  "code_file_count": 78,
+  "source_bytes": 487177,
+  "example_file": "setup.py",
+  "omitted": [
+    {
+      "path": "third_party/mmcv",
+      "sha": "30f305810702f47525a28e6a58d52414ecb79d0f",
+      "mode": "160000",
+      "reason": "submodule"
+    },
+    {
+      "path": "third_party/mmdetection",
+      "sha": "ca11860f4f3c3ca2ce8340e2686eeaec05b29111",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitmodules",
+      "sha": "cdd6c360b9c57d5ad2988e7dc51e18ed6836c58d",
+      "mode": "100644",
+      "bytes": 217
+    },
+    {
+      "path": "LICENSE",
+      "sha": "aa97d08f4bba3db954a6019cc8b97d4fc92a9f79",
+      "mode": "100644",
+      "bytes": 11436
+    },
+    {
+      "path": "README.md",
+      "sha": "a4144cfbccd3978ad234a4b13fe5ee8862bc4e69",
+      "mode": "100644",
+      "bytes": 2491
+    },
+    {
+      "path": "configs/_base_/datasets/coco_instance.py",
+      "sha": "eda5e2c3823c109bd5bc03f0451289ff94b9f0a7",
+      "mode": "100644",
+      "bytes": 1864
+    },
+    {
+      "path": "configs/_base_/datasets/coco_keypoint.py",
+      "sha": "b66fd7c755da52f1cdac8d04ac7e48cf72b6983a",
+      "mode": "100644",
+      "bytes": 3814
+    },
+    {
+      "path": "configs/_base_/datasets/crowdpose_keypoint.py",
+      "sha": "1709858a87a60ed36870a91124fec93e536f876c",
+      "mode": "100644",
+      "bytes": 4108
+    },
+    {
+      "path": "configs/_base_/datasets/lvis_v1_instance.py",
+      "sha": "2ac0ba990090e97e79c89c741567d1935ccaf70f",
+      "mode": "100644",
+      "bytes": 2002
+    },
+    {
+      "path": "configs/_base_/default_runtime.py",
+      "sha": "5b0b1452c0a625e331be7b1e6c5cf341cc91ff64",
+      "mode": "100644",
+      "bytes": 791
+    },
+    {
+      "path": "configs/dk-detr/README.md",
+      "sha": "6d37f7d932983fa0bde27063621024c5cf9a0025",
+      "mode": "100644",
+      "bytes": 3380
+    },
+    {
+      "path": "configs/dk-detr/dkd_r50_70e_lvis.py",
+      "sha": "1fb8d619aa6329d8b6d5e1fc98ebd5b264ab053a",
+      "mode": "100644",
+      "bytes": 6705
+    },
+    {
+      "path": "configs/dk-detr/dkd_r50_70e_test_coco.py",
+      "sha": "dc72c4119d6f1303b76598525fdb7a51525ff9fa",
+      "mode": "100644",
+      "bytes": 613
+    },
+    {
+      "path": "configs/dk-detr/dkd_r50_70e_test_obj365.py",
+      "sha": "47e850555c17ef398fe857cb722d208819f0b920",
+      "mode": "100644",
+      "bytes": 588
+    },
+    {
+      "path": "configs/dk-detr/dkd_r50_70e_test_voc.py",
+      "sha": "38bef1663074cbba1f447400ca136f4c5e4bf94d",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "configs/inspose/README.md",
+      "sha": "638e7fc300b86ff3224173112711533d80a35941",
+      "mode": "100644",
+      "bytes": 1262
+    },
+    {
+      "path": "configs/inspose/inspose_r50_8x4_3x_coco.py",
+      "sha": "9615348246a55f1189a9810db7f15a6ae522d17b",
+      "mode": "100644",
+      "bytes": 4544
+    },
+    {
+      "path": "configs/petr/README.md",
+      "sha": "b4c94832a47143a0efa5ffd313a95e77cc25ec3a",
+      "mode": "100644",
+      "bytes": 3386
+    },
+    {
+      "path": "configs/petr/petr_r101_16x2_100e_coco.py",
+      "sha": "40fdb61f476f3f896601b317196c5723917fc776",
+      "mode": "100644",
+      "bytes": 173
+    },
+    {
+      "path": "configs/petr/petr_r50_16x2_100e_coco.py",
+      "sha": "8a3cbf351f6de0371f500c723cb73cdde46c6b61",
+      "mode": "100644",
+      "bytes": 5493
+    },
+    {
+      "path": "configs/petr/petr_swin-l-p4-w7-224-22kto1k_16x1_100e_coco.py",
+      "sha": "53a213a6645f6cbeccfd5dd6a6a3a0b585a94467",
+      "mode": "100644",
+      "bytes": 820
+    },
+    {
+      "path": "configs/petr/petr_swin-l-p4-w7-224-22kto1k_16x1_100e_crowdpose.py",
+      "sha": "540827cc88a4ec5c9a22ab78ad0dcccfd0950280",
+      "mode": "100644",
+      "bytes": 6007
+    },
+    {
+      "path": "configs/petr/petr_swin-l-p4-w7-224-22kto1k_16x1_100e_crowdpose_flip_test.py",
+      "sha": "6c5dd077f2b833644727605d5f5bb7cc9535f598",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "configs/soit/README.md",
+      "sha": "e5dfaa2ed4e3bc9117da3cc28670c80667f8c619",
+      "mode": "100644",
+      "bytes": 1852
+    },
+    {
+      "path": "configs/soit/soit_r101_16x2_50e_coco.py",
+      "sha": "c88019620f2f487da7464e3996e66579264e514a",
+      "mode": "100644",
+      "bytes": 172
+    },
+    {
+      "path": "configs/soit/soit_r50_16x2_50e_coco.py",
+      "sha": "ef06c74f72dc10037f0e3c4735f783174d3d9c85",
+      "mode": "100644",
+      "bytes": 7964
+    },
+    {
+      "path": "demo/image_demo.py",
+      "sha": "44d49e8373a975ba60d58d3f7632f17268d73484",
+      "mode": "100644",
+      "bytes": 2183
+    },
+    {
+      "path": "docs/get_started.md",
+      "sha": "4794bff6d68aab0949dde2022cc9ab1e3d5e3661",
+      "mode": "100644",
+      "bytes": 2562
+    },
+    {
+      "path": "opera/__init__.py",
+      "sha": "c68a0ca1b96cbe9e70a4dbcc8308b860a79d3db9",
+      "mode": "100644",
+      "bytes": 159
+    },
+    {
+      "path": "opera/apis/__init__.py",
+      "sha": "e22cb09931f17860e3a337a8ffcf170e3e5abaed",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "opera/apis/inference.py",
+      "sha": "8da3796822ba8c05fb72b60e3145c0443602656f",
+      "mode": "100644",
+      "bytes": 8498
+    },
+    {
+      "path": "opera/apis/test.py",
+      "sha": "8ef796e89a5fe2a42e5eed7144ed0ebe5b64bc39",
+      "mode": "100644",
+      "bytes": 8078
+    },
+    {
+      "path": "opera/apis/train.py",
+      "sha": "3c8899d692fca9121c9d9541d886c319c7333217",
+      "mode": "100644",
+      "bytes": 8291
+    },
+    {
+      "path": "opera/core/__init__.py",
+      "sha": "a73b1dbc53a3fac4d39a467844917169dc43777d",
+      "mode": "100644",
+      "bytes": 190
+    },
+    {
+      "path": "opera/core/bbox/__init__.py",
+      "sha": "1dd24ccd666f08ab92d4b4078779ea16886ffb10",
+      "mode": "100644",
+      "bytes": 261
+    },
+    {
+      "path": "opera/core/bbox/assigners/__init__.py",
+      "sha": "360182b5da25474b11d2304d4cb8c28d5f683599",
+      "mode": "100644",
+      "bytes": 158
+    },
+    {
+      "path": "opera/core/bbox/assigners/hungarian_assigner.py",
+      "sha": "54051bb718fdd635a979f4dc9711c78e236cd5ed",
+      "mode": "100644",
+      "bytes": 6821
+    },
+    {
+      "path": "opera/core/bbox/builder.py",
+      "sha": "a75610cacd1474b55eaa9bb5a4c6c22f4425f245",
+      "mode": "100644",
+      "bytes": 947
+    },
+    {
+      "path": "opera/core/bbox/match_costs/__init__.py",
+      "sha": "bf1b62406e69a35b415047025ae9983e0edc5b53",
+      "mode": "100644",
+      "bytes": 184
+    },
+    {
+      "path": "opera/core/bbox/match_costs/builder.py",
+      "sha": "f4fd6109b3ed43493095380f25acdae9eecbf27e",
+      "mode": "100644",
+      "bytes": 396
+    },
+    {
+      "path": "opera/core/bbox/match_costs/match_cost.py",
+      "sha": "f20c123f4670b5cd5fdb829ec067926764179538",
+      "mode": "100644",
+      "bytes": 4654
+    },
+    {
+      "path": "opera/core/evaluation/__init__.py",
+      "sha": "db1ad7d31d8d4d5878227c1a4ade2d60ede169f4",
+      "mode": "100644",
+      "bytes": 154
+    },
+    {
+      "path": "opera/core/evaluation/eval_hooks.py",
+      "sha": "dd98b2526d061363ac2a936e6ffcd761cf31050e",
+      "mode": "100644",
+      "bytes": 5604
+    },
+    {
+      "path": "opera/core/keypoint/__init__.py",
+      "sha": "a13d01ed321e45f2a964275ef8c963adc8d87564",
+      "mode": "100644",
+      "bytes": 495
+    },
+    {
+      "path": "opera/core/keypoint/transforms.py",
+      "sha": "df89c5cfe8f5c4c4a7281793c40624cce0e3dbe4",
+      "mode": "100644",
+      "bytes": 7020
+    },
+    {
+      "path": "opera/core/post_processing/__init__.py",
+      "sha": "363fbaa5fd7c03bc491373eaddc910baf6619d3d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "opera/core/runner/__init__.py",
+      "sha": "363fbaa5fd7c03bc491373eaddc910baf6619d3d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "opera/datasets/__init__.py",
+      "sha": "e957737ab3e46aea2a9b19b2619b7c16ddcadd8b",
+      "mode": "100644",
+      "bytes": 488
+    },
+    {
+      "path": "opera/datasets/builder.py",
+      "sha": "5d1459618406d22b733b8cfe2e89e9049ea667ff",
+      "mode": "100644",
+      "bytes": 7924
+    },
+    {
+      "path": "opera/datasets/coco_pose.py",
+      "sha": "f4a43e745baaa3bfb71a652e4f4cc87992c2f1a6",
+      "mode": "100644",
+      "bytes": 18233
+    },
+    {
+      "path": "opera/datasets/crowd_pose.py",
+      "sha": "3fcfc4c18439a0567466f096da515c6e14625a78",
+      "mode": "100644",
+      "bytes": 11216
+    },
+    {
+      "path": "opera/datasets/objects365.py",
+      "sha": "c9f3e1c463ddc7d43bec7b14d5c95775fdf6c5af",
+      "mode": "100644",
+      "bytes": 7454
+    },
+    {
+      "path": "opera/datasets/pipelines/__init__.py",
+      "sha": "1df6c00872415ea5135722518e3dc2ffcc8d65bf",
+      "mode": "100644",
+      "bytes": 353
+    },
+    {
+      "path": "opera/datasets/pipelines/formatting.py",
+      "sha": "806aca2d269be40fd9fd717835ca08e7d8939f94",
+      "mode": "100644",
+      "bytes": 2206
+    },
+    {
+      "path": "opera/datasets/pipelines/loading.py",
+      "sha": "0c9b6d27dc7f3d3c1a4fa58f972fb9941cb7489c",
+      "mode": "100644",
+      "bytes": 2651
+    },
+    {
+      "path": "opera/datasets/pipelines/transforms.py",
+      "sha": "94878e34e6c602767e77a406e6c04ef0be02bfac",
+      "mode": "100644",
+      "bytes": 22275
+    },
+    {
+      "path": "opera/datasets/utils.py",
+      "sha": "6c6d34ced52adba09cd43cf92758776073a51d07",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "opera/models/__init__.py",
+      "sha": "d8cda4c39c70b1b43a486b1b4bd7559f4bc076a2",
+      "mode": "100644",
+      "bytes": 733
+    },
+    {
+      "path": "opera/models/backbones/__init__.py",
+      "sha": "363fbaa5fd7c03bc491373eaddc910baf6619d3d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "opera/models/builder.py",
+      "sha": "772256f5f61a6da6da03ecf7408ca5418b120dd7",
+      "mode": "100644",
+      "bytes": 1462
+    },
+    {
+      "path": "opera/models/dense_heads/__init__.py",
+      "sha": "593b48a0a3be6b3d8e2baad3af1b4f5e5c163141",
+      "mode": "100644",
+      "bytes": 270
+    },
+    {
+      "path": "opera/models/dense_heads/dkdetr_head.py",
+      "sha": "531183011826dec1b5650878fe089979b00c63b2",
+      "mode": "100644",
+      "bytes": 6798
+    },
+    {
+      "path": "opera/models/dense_heads/inspose_head.py",
+      "sha": "afcad00ffeaa94d04c323b0b08df6934d8201305",
+      "mode": "100644",
+      "bytes": 48918
+    },
+    {
+      "path": "opera/models/dense_heads/petr_head.py",
+      "sha": "115a52f982adf4c63868d08ad66f6d240bd20d11",
+      "mode": "100644",
+      "bytes": 48995
+    },
+    {
+      "path": "opera/models/dense_heads/soit_head.py",
+      "sha": "2f068a6f1f8fc3342062a4019ac8f8692aebd568",
+      "mode": "100644",
+      "bytes": 47757
+    },
+    {
+      "path": "opera/models/detectors/__init__.py",
+      "sha": "2195b2308abe116874e036f601ed5955714ff7dc",
+      "mode": "100644",
+      "bytes": 218
+    },
+    {
+      "path": "opera/models/detectors/dkdetr.py",
+      "sha": "3e44037b2162f0bdccf2ec174ce94434859f3ddd",
+      "mode": "100644",
+      "bytes": 2394
+    },
+    {
+      "path": "opera/models/detectors/inspose.py",
+      "sha": "3bb020aff423f44f79648f05bb2b2f7c0c1529f8",
+      "mode": "100644",
+      "bytes": 3711
+    },
+    {
+      "path": "opera/models/detectors/petr.py",
+      "sha": "6420017192e160b673ed7cab1800f8ac15ea8996",
+      "mode": "100644",
+      "bytes": 20648
+    },
+    {
+      "path": "opera/models/detectors/soit.py",
+      "sha": "c9c9823e164af1857792220079819ffe4b9f2f09",
+      "mode": "100644",
+      "bytes": 2266
+    },
+    {
+      "path": "opera/models/losses/__init__.py",
+      "sha": "fa66884cb33a40b2664b296dd2479cfa28cc757a",
+      "mode": "100644",
+      "bytes": 288
+    },
+    {
+      "path": "opera/models/losses/center_focal_loss.py",
+      "sha": "34414e7db8a029d9c60a1f7dc107762a0d4f98a3",
+      "mode": "100644",
+      "bytes": 3109
+    },
+    {
+      "path": "opera/models/losses/oks_loss.py",
+      "sha": "87b0464dbcd6a4838a19ce00f826828358098505",
+      "mode": "100644",
+      "bytes": 5280
+    },
+    {
+      "path": "opera/models/necks/__init__.py",
+      "sha": "363fbaa5fd7c03bc491373eaddc910baf6619d3d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "opera/models/roi_heads/__init__.py",
+      "sha": "363fbaa5fd7c03bc491373eaddc910baf6619d3d",
+      "mode": "100644",
+      "bytes": 67
+    },
+    {
+      "path": "opera/models/utils/__init__.py",
+      "sha": "d9266c6a943bc26950b3e96b6c5b9d46d6d3e0e8",
+      "mode": "100644",
+      "bytes": 1086
+    },
+    {
+      "path": "opera/models/utils/builder.py",
+      "sha": "84f57c686f6597a5464e9cee162251ee1fbbb0db",
+      "mode": "100644",
+      "bytes": 1673
+    },
+    {
+      "path": "opera/models/utils/positional_encoding.py",
+      "sha": "7bc7ab7a4237ad3c8caaab9f840c43b07001dffc",
+      "mode": "100644",
+      "bytes": 4145
+    },
+    {
+      "path": "opera/models/utils/text_encoder.py",
+      "sha": "af23d6d4e223c6f017064c0f67eb925aa5a6f54c",
+      "mode": "100644",
+      "bytes": 5688
+    },
+    {
+      "path": "opera/models/utils/transformer.py",
+      "sha": "d394e0bce0029be0375b50dd178821655cb05860",
+      "mode": "100644",
+      "bytes": 43244
+    },
+    {
+      "path": "opera/version.py",
+      "sha": "8b08635ea6ae42912bbbb2e68a09841f8d4f15e2",
+      "mode": "100644",
+      "bytes": 547
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "6981bd723391a980c0f22baeab39d0adbcb68679",
+      "mode": "100644",
+      "bytes": 109
+    },
+    {
+      "path": "requirements/build.txt",
+      "sha": "8ae59ce056ec0e11269f8c670f79a96d1175ea49",
+      "mode": "100644",
+      "bytes": 61
+    },
+    {
+      "path": "requirements/docs.txt",
+      "sha": "45885d9b0071e7e03e12ed116c424cd034d7a758",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "requirements/mminstall.txt",
+      "sha": "b53dbf4108e40ef58b06e02ee38f89f9bea4f806",
+      "mode": "100644",
+      "bytes": 18
+    },
+    {
+      "path": "requirements/optional.txt",
+      "sha": "3f04f1a79cb56eb93ec7ffb3c1869f1bb3c0d927",
+      "mode": "100644",
+      "bytes": 61
+    },
+    {
+      "path": "requirements/readthedocs.txt",
+      "sha": "0542bfce6dff3b002a1d33e53c0be975e7feed4a",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "requirements/runtime.txt",
+      "sha": "34ab986ba96b87332aa0dfbce1cdc6c161b1ffae",
+      "mode": "100644",
+      "bytes": 66
+    },
+    {
+      "path": "requirements/tests.txt",
+      "sha": "f88974e5decd3eaf9c27ca84f4dfe4f226266935",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": "setup.cfg",
+      "sha": "4147f279bb040b343312092d25268e6dff26d945",
+      "mode": "100644",
+      "bytes": 646
+    },
+    {
+      "path": "setup.py",
+      "sha": "28aea65cd1c74d1a5686c1815701994df7497172",
+      "mode": "100644",
+      "bytes": 7891
+    },
+    {
+      "path": "tools/dataset_converters/keypoint2pseudo_box.py",
+      "sha": "2740a4cb0f57f73b1d1c61af714edfe12fe18939",
+      "mode": "100644",
+      "bytes": 1567
+    },
+    {
+      "path": "tools/dist_test.sh",
+      "sha": "3c74ec6ecd1f08049a3234f2562f8be7107ed6ec",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "tools/dist_train.sh",
+      "sha": "5b43fffbf28fc9b8ba7c14efcd5e4f8b19279470",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "tools/eval_metric.py",
+      "sha": "fb80dcaf6e495ffca7aa8e6b43eed40341b95a6d",
+      "mode": "100644",
+      "bytes": 2938
+    },
+    {
+      "path": "tools/test.py",
+      "sha": "909882e03975054db2984f66db39898555eedb75",
+      "mode": "100644",
+      "bytes": 10507
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "995a94a48ae2572664bed372fb6bff508f8a3785",
+      "mode": "100644",
+      "bytes": 9031
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
