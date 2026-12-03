@@ -1,0 +1,6 @@
+Original source: https://github.com/yh-pengtu/FemtoDet
+Resolved source: https://github.com/yh-pengtu/FemtoDet
+Imported upstream SHA: 2073227679e1fdf7d4adb994ffbe298576feaa13
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
