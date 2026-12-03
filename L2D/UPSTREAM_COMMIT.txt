@@ -1,0 +1,6 @@
+Original source: https://github.com/penghui-yang/L2D
+Resolved source: https://github.com/penghui-yang/L2D
+Imported upstream SHA: ea7fa5581de3cd0dba2f4d5ba3e3aaed78837a58
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,294 @@
+{
+  "folder": "L2D",
+  "repo": "penghui-yang/L2D",
+  "resolved_repo": "penghui-yang/L2D",
+  "status": "imported",
+  "upstream_commit": "ea7fa5581de3cd0dba2f4d5ba3e3aaed78837a58",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "5f2b0249648ad4bca0c84087eb2465a4f1e60ce475bf3a9eda214f54f85259d9",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 45,
+  "code_file_count": 38,
+  "source_bytes": 9252768,
+  "example_file": "dataloader.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "030478fd3e5c8467b79ce2994dce672a10c86402",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "LICENSE",
+      "sha": "ce6fedb1704036b72ee9345a679fde45bb3de103",
+      "mode": "100644",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "sha": "5312496405a174e5dd1751f8b0cbb058f5a6153f",
+      "mode": "100644",
+      "bytes": 5176
+    },
+    {
+      "path": "appendix/train_anno.json",
+      "sha": "fb448603f5770c8c57f2788abe7df3db76a704df",
+      "mode": "100644",
+      "bytes": 6031180
+    },
+    {
+      "path": "appendix/val_anno.json",
+      "sha": "4901d3c25291241cab0ea09badb0162020b0cb61",
+      "mode": "100644",
+      "bytes": 2864345
+    },
+    {
+      "path": "configs/coco/resnet101_to_resnet34_l2d.py",
+      "sha": "52a44d4710f5303295f0c9b7a669e0ca2018db80",
+      "mode": "100644",
+      "bytes": 657
+    },
+    {
+      "path": "criterion/__init__.py",
+      "sha": "8885f0207e13afc9ae8bacf1a90dc7da3ca3e733",
+      "mode": "100644",
+      "bytes": 69
+    },
+    {
+      "path": "criterion/distiller_zoo/__init__.py",
+      "sha": "2791ec623ea5601ff249b6aaa2a7fb17cb42722b",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "criterion/distiller_zoo/base_distiller.py",
+      "sha": "a98bd2f0e96b7e95409f805356326c3162dde79f",
+      "mode": "100644",
+      "bytes": 1474
+    },
+    {
+      "path": "criterion/distiller_zoo/ft_based/__init__.py",
+      "sha": "43cd30882bdd99dd2f14424875da196e6d01df7a",
+      "mode": "100644",
+      "bytes": 169
+    },
+    {
+      "path": "criterion/distiller_zoo/ft_based/pkt.py",
+      "sha": "aeeaea4004099bfd59089d6b079c29c5140c4855",
+      "mode": "100644",
+      "bytes": 1790
+    },
+    {
+      "path": "criterion/distiller_zoo/ft_based/reviewkd.py",
+      "sha": "afa8f157b7f7b74826f71d05614618c09b10d777",
+      "mode": "100644",
+      "bytes": 5512
+    },
+    {
+      "path": "criterion/distiller_zoo/ft_based/rkd.py",
+      "sha": "5f56a045d80b76ac053043b521ee2e2731324ba5",
+      "mode": "100644",
+      "bytes": 1965
+    },
+    {
+      "path": "criterion/distiller_zoo/le_based/__init__.py",
+      "sha": "6adf1f141b7150be802a5cf5dd6297a7e5d19287",
+      "mode": "100644",
+      "bytes": 156
+    },
+    {
+      "path": "criterion/distiller_zoo/le_based/cd.py",
+      "sha": "ffaddaed269fcbc8d972ea749994411571849a48",
+      "mode": "100644",
+      "bytes": 1025
+    },
+    {
+      "path": "criterion/distiller_zoo/le_based/huber_dist.py",
+      "sha": "423ecf7ed9be27889a5311b6cc106326c10522fe",
+      "mode": "100644",
+      "bytes": 760
+    },
+    {
+      "path": "criterion/distiller_zoo/le_based/id.py",
+      "sha": "ebd3d72d5dcf598869acec16d200178716c16275",
+      "mode": "100644",
+      "bytes": 1034
+    },
+    {
+      "path": "criterion/distiller_zoo/le_based/led.py",
+      "sha": "26f17365289cd9dd645a717a87c231e01a0990ac",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "criterion/distiller_zoo/logits_based/__init__.py",
+      "sha": "360cac8f94500bfdbdbb393ff7dfeadeafc6b21a",
+      "mode": "100644",
+      "bytes": 133
+    },
+    {
+      "path": "criterion/distiller_zoo/logits_based/mld.py",
+      "sha": "050919f5f75f3583d7162fc60a2aafe0fcc46fea",
+      "mode": "100644",
+      "bytes": 1005
+    },
+    {
+      "path": "criterion/distiller_zoo/logits_based/psm.py",
+      "sha": "dc2729618ab7a59a911dc7a264d5d91c94edec1f",
+      "mode": "100644",
+      "bytes": 1125
+    },
+    {
+      "path": "criterion/distiller_zoo/none.py",
+      "sha": "1492d32f800a8af39422bbc37b42f289213773e7",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "criterion/loss/__init__.py",
+      "sha": "4430ded7f2908f0c6ecc789bc3fb072ef703e211",
+      "mode": "100644",
+      "bytes": 36
+    },
+    {
+      "path": "criterion/loss/bce.py",
+      "sha": "48590363a031b8d322ea1221966a7ee1d9da0793",
+      "mode": "100644",
+      "bytes": 1019
+    },
+    {
+      "path": "data/__init__.py",
+      "sha": "8e4b6ec0de3f2cd099295bc9ca3c1d03c2cd4124",
+      "mode": "100644",
+      "bytes": 102
+    },
+    {
+      "path": "data/coco.py",
+      "sha": "70dbc8ff96a8926f0a05c6150590cf0600d6c43d",
+      "mode": "100644",
+      "bytes": 1630
+    },
+    {
+      "path": "data/nus.py",
+      "sha": "094f449f14273ea78747ece894adfecd314b2aae",
+      "mode": "100644",
+      "bytes": 2328
+    },
+    {
+      "path": "data/voc.py",
+      "sha": "6d83bb95829c55a4916730d910a1c62ea396f6f1",
+      "mode": "100644",
+      "bytes": 2739
+    },
+    {
+      "path": "dataloader.py",
+      "sha": "4a5faa0635ad58572607da41bb6413cad5aef4e3",
+      "mode": "100644",
+      "bytes": 4433
+    },
+    {
+      "path": "evaluate.py",
+      "sha": "5698eda85690a29ce172f70da301511cf2b72242",
+      "mode": "100644",
+      "bytes": 1888
+    },
+    {
+      "path": "learner.py",
+      "sha": "08c60df1eaf9fe4d56965066419dbccef1da77f0",
+      "mode": "100644",
+      "bytes": 2617
+    },
+    {
+      "path": "main.py",
+      "sha": "dd6963b1b629a94873f5a246cc2c16ca595bc467",
+      "mode": "100644",
+      "bytes": 5190
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "d077ae322f761fb8452a34868aea1446933b14d9",
+      "mode": "100644",
+      "bytes": 231
+    },
+    {
+      "path": "models/ml_decoder.py",
+      "sha": "067f2fcb4414f90066ac1723d445777c4291bb7b",
+      "mode": "100644",
+      "bytes": 6489
+    },
+    {
+      "path": "models/mobilenetv2.py",
+      "sha": "40cff86aabda49bcd0112eef5221e6684dff5581",
+      "mode": "100644",
+      "bytes": 5654
+    },
+    {
+      "path": "models/repvgg.py",
+      "sha": "8917fc72998f1111f75ab7091ddf1f94468224b4",
+      "mode": "100644",
+      "bytes": 12510
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "d0e2aacb4ae5bddd1880c022a5789ccf96837b27",
+      "mode": "100644",
+      "bytes": 12067
+    },
+    {
+      "path": "models/swin_transformer.py",
+      "sha": "5a66b0d03c7bcd1d97c94f0fb2aa1c5ca425c32a",
+      "mode": "100644",
+      "bytes": 28966
+    },
+    {
+      "path": "models/tools.py",
+      "sha": "da06c216e997dee12738b8766133862df53dc094",
+      "mode": "100644",
+      "bytes": 2283
+    },
+    {
+      "path": "pics/LED.jpg",
+      "sha": "86daac96828a268be89c50718c35b2a4f145e7c6",
+      "mode": "100644",
+      "bytes": 240522
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "ba6d1343c221abc02bb26cf578f24994ce334d2e",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "tools/add_weight_decay.py",
+      "sha": "f62903e338a898f69ec8b974172a48ef0ebbb5b9",
+      "mode": "100644",
+      "bytes": 520
+    },
+    {
+      "path": "tools/cut_out_pil.py",
+      "sha": "fa62d03d5681bc0126e8a4b2b2f75c51dfbace48",
+      "mode": "100644",
+      "bytes": 850
+    },
+    {
+      "path": "tools/set_up_seed.py",
+      "sha": "d950d984035b786a1bb4a19e1f06c889f3c07da3",
+      "mode": "100644",
+      "bytes": 284
+    },
+    {
+      "path": "train.py",
+      "sha": "62937f8c4d14ab025530f2e5ccfadd72b81545f9",
+      "mode": "100644",
+      "bytes": 504
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
