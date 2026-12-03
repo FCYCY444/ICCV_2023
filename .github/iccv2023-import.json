@@ -1,0 +1,1891 @@
+{
+  "version": 1,
+  "target": "FCYCY444/ICCV_2023",
+  "checked_on": "2026-12-03",
+  "records": [
+    {
+      "repo": "shaunyuan22/CFINet",
+      "folder": "CFINet",
+      "paper_ids": [
+        "I23-1921"
+      ],
+      "titles": [
+        "Small Object Detection via Coarse-to-fine Proposal Generation and Imitation Learning"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "shaunyuan22/CFINet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1921\n\nSmall Object Detection via Coarse-to-fine Proposal Generation and Imitation Learning\n\n- 作者实现。定位粗到细候选生成和特征模仿前，先比对 SODA 配置和所用基础检测器。 [作者仓库](https://github.com/shaunyuan22/CFINet)\n- 查看 [README](https://github.com/shaunyuan22/CFINet/blob/master/README.md)、[configs](https://github.com/shaunyuan22/CFINet/tree/master/configs)。[Apache-2.0](https://github.com/shaunyuan22/CFINet/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "zcablii/LSKNet",
+      "folder": "LSKNet",
+      "paper_ids": [
+        "I23-0845"
+      ],
+      "titles": [
+        "Large Selective Kernel Network for Remote Sensing Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "zcablii/LSKNet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0845\n\nLarge Selective Kernel Network for Remote Sensing Object Detection\n\n- 作者实现。README 同时链接 ICCV 2023 和 IJCV 扩展，复验时核对会议版实验配置。 [作者仓库](https://github.com/zcablii/LSKNet)\n- 查看 [README](https://github.com/zcablii/LSKNet/blob/main/README.md)、[configs](https://github.com/zcablii/LSKNet/tree/main/configs)。[含非商业条款，详见仓库许可](https://github.com/zcablii/LSKNet/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0845\n\nLarge Selective Kernel Network for Remote Sensing Object Detection\n\n- 作者实现。README 同时链接 ICCV 2023 和 IJCV 扩展，复验时核对会议版实验配置。 [作者仓库](https://github.com/zcablii/LSKNet)\n- 查看 [README](https://github.com/zcablii/LSKNet/blob/main/README.md)、[configs](https://github.com/zcablii/LSKNet/tree/main/configs)。[含非商业条款，详见仓库许可](https://github.com/zcablii/LSKNet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "yh-pengtu/FemtoDet",
+      "folder": "FemtoDet",
+      "paper_ids": [
+        "I23-1490"
+      ],
+      "titles": [
+        "FemtoDet: An Object Detection Baseline for Energy Versus Performance Tradeoffs"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "yh-pengtu/FemtoDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1490\n\nFemtoDet: An Object Detection Baseline for Energy Versus Performance Tradeoffs\n\n- 作者实现。从 README 和 configs 核对骨干、颈部与检测头，论文的移动设备能耗需按实际板端复验。 [作者仓库](https://github.com/yh-pengtu/FemtoDet)\n- 查看 [README](https://github.com/yh-pengtu/FemtoDet/blob/main/README.md)、[configs](https://github.com/yh-pengtu/FemtoDet/tree/main/configs)。[Apache-2.0](https://github.com/yh-pengtu/FemtoDet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "khurramHashmi/FeatEnHancer",
+      "folder": "FeatEnHancer",
+      "paper_ids": [
+        "I23-0502"
+      ],
+      "titles": [
+        "FeatEnHancer: Enhancing Hierarchical Features for Object Detection and Beyond Under Low-Light Vision"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "khurramHashmi/FeatEnHancer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0502\n\nFeatEnHancer: Enhancing Hierarchical Features for Object Detection and Beyond Under Low-Light Vision\n\n- 作者实现。先看低光检测目录，再查多尺度增强与掩膜训练子目录。 [作者仓库](https://github.com/khurramHashmi/FeatEnHancer)\n- 查看 [README](https://github.com/khurramHashmi/FeatEnHancer/blob/main/README.md)、[low-light-object-detection-detectron2](https://github.com/khurramHashmi/FeatEnHancer/tree/main/low-light-object-detection-detectron2)。[含非商业条款，详见仓库许可](https://github.com/khurramHashmi/FeatEnHancer/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0502\n\nFeatEnHancer: Enhancing Hierarchical Features for Object Detection and Beyond Under Low-Light Vision\n\n- 作者实现。先看低光检测目录，再查多尺度增强与掩膜训练子目录。 [作者仓库](https://github.com/khurramHashmi/FeatEnHancer)\n- 查看 [README](https://github.com/khurramHashmi/FeatEnHancer/blob/main/README.md)、[low-light-object-detection-detectron2](https://github.com/khurramHashmi/FeatEnHancer/tree/main/low-light-object-detection-detectron2)。[含非商业条款，详见仓库许可](https://github.com/khurramHashmi/FeatEnHancer/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "mit-han-lab/efficientvit",
+      "folder": "efficientvit",
+      "paper_ids": [
+        "I23-0097"
+      ],
+      "titles": [
+        "EfficientViT: Lightweight Multi-Scale Attention for High-Resolution Dense Prediction"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "mit-han-lab/efficientvit",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0097\n\nEfficientViT: Lightweight Multi-Scale Attention for High-Resolution Dense Prediction\n\n- 作者实现。入口目录涵盖 EfficientViT 系列，移植时先核对 ICCV 2023 的分割骨干和多尺度注意力。 [作者仓库](https://github.com/mit-han-lab/efficientvit)\n- 查看 [README](https://github.com/mit-han-lab/efficientvit/blob/master/README.md)、[efficientvit](https://github.com/mit-han-lab/efficientvit/tree/master/efficientvit)。[Apache-2.0](https://github.com/mit-han-lab/efficientvit/blob/master/LICENSE)。",
+        "叶面斑块": "I23-0097\n\nEfficientViT: Lightweight Multi-Scale Attention for High-Resolution Dense Prediction\n\n- 作者实现。入口目录涵盖 EfficientViT 系列，移植时先核对 ICCV 2023 的分割骨干和多尺度注意力。 [作者仓库](https://github.com/mit-han-lab/efficientvit)\n- 查看 [README](https://github.com/mit-han-lab/efficientvit/blob/master/README.md)、[efficientvit](https://github.com/mit-han-lab/efficientvit/tree/master/efficientvit)。[Apache-2.0](https://github.com/mit-han-lab/efficientvit/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "tiny-smart/dysample",
+      "folder": "dysample",
+      "paper_ids": [
+        "I23-0976"
+      ],
+      "titles": [
+        "Learning to Upsample by Learning to Sample"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "tiny-smart/dysample",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0976\n\nLearning to Upsample by Learning to Sample\n\n- 作者组件。优先看 dysample.py 中的采样和分组，核查 grid sample 与目标部署后端。 [作者仓库](https://github.com/tiny-smart/dysample)\n- 查看 [README](https://github.com/tiny-smart/dysample/blob/main/README.md)、[dysample.py](https://github.com/tiny-smart/dysample/blob/main/dysample.py)。[MIT](https://github.com/tiny-smart/dysample/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0976\n\nLearning to Upsample by Learning to Sample\n\n- 作者组件。优先看 dysample.py 中的采样和分组，核查 grid sample 与目标部署后端。 [作者仓库](https://github.com/tiny-smart/dysample)\n- 查看 [README](https://github.com/tiny-smart/dysample/blob/main/README.md)、[dysample.py](https://github.com/tiny-smart/dysample/blob/main/dysample.py)。[MIT](https://github.com/tiny-smart/dysample/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "apple-aiml-research/ml-fastvit",
+      "folder": "ml-fastvit",
+      "paper_ids": [
+        "I23-1507"
+      ],
+      "titles": [
+        "FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "apple-aiml-research/ml-fastvit",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1507\n\nFastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization\n\n- 作者实现。查看模型与导出入口，重点对照 RepMixer 重参数化前后的输出。 [作者仓库](https://github.com/apple-aiml-research/ml-fastvit)\n- 查看 [README](https://github.com/apple-aiml-research/ml-fastvit/blob/main/README.md)、[train.py](https://github.com/apple-aiml-research/ml-fastvit/blob/main/train.py)、[export_model.py](https://github.com/apple-aiml-research/ml-fastvit/blob/main/export_model.py)、[models](https://github.com/apple-aiml-research/ml-fastvit/tree/main/models)。[仓库许可文件](https://github.com/apple-aiml-research/ml-fastvit/blob/main/LICENSE)。",
+        "叶面斑块": "I23-1507\n\nFastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization\n\n- 作者实现。查看模型与导出入口，重点对照 RepMixer 重参数化前后的输出。 [作者仓库](https://github.com/apple-aiml-research/ml-fastvit)\n- 查看 [README](https://github.com/apple-aiml-research/ml-fastvit/blob/main/README.md)、[train.py](https://github.com/apple-aiml-research/ml-fastvit/blob/main/train.py)、[export_model.py](https://github.com/apple-aiml-research/ml-fastvit/blob/main/export_model.py)、[models](https://github.com/apple-aiml-research/ml-fastvit/tree/main/models)。[仓库许可文件](https://github.com/apple-aiml-research/ml-fastvit/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "zkkli/RepQ-ViT",
+      "folder": "RepQ-ViT",
+      "paper_ids": [
+        "I23-0878"
+      ],
+      "titles": [
+        "RepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "zkkli/RepQ-ViT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0878\n\nRepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers\n\n- 作者实现。RepQ-ViT 将复杂激活尺度变换折入易量化层。 [作者仓库](https://github.com/zkkli/RepQ-ViT)\n- 查看 [README](https://github.com/zkkli/RepQ-ViT/blob/main/README.md)、[detection](https://github.com/zkkli/RepQ-ViT/tree/main/detection)。[Apache-2.0](https://github.com/zkkli/RepQ-ViT/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0878\n\nRepQ-ViT: Scale Reparameterization for Post-Training Quantization of Vision Transformers\n\n- 作者实现。RepQ-ViT 将复杂激活尺度变换折入易量化层。 [作者仓库](https://github.com/zkkli/RepQ-ViT)\n- 查看 [README](https://github.com/zkkli/RepQ-ViT/blob/main/README.md)、[detection](https://github.com/zkkli/RepQ-ViT/tree/main/detection)。[Apache-2.0](https://github.com/zkkli/RepQ-ViT/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "lijm48/CI-SSOD",
+      "folder": "CI-SSOD",
+      "paper_ids": [
+        "I23-0833"
+      ],
+      "titles": [
+        "Gradient-based Sampling for Class Imbalanced Semi-supervised Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "lijm48/CI-SSOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0833\n\nGradient-based Sampling for Class Imbalanced Semi-supervised Object Detection\n\n- 作者实现。Gradient-based Sampling 按梯度补偿半监督检测类别偏斜。 [作者仓库](https://github.com/lijm48/CI-SSOD)\n- 查看 [README](https://github.com/lijm48/CI-SSOD/blob/main/README.md)、[train.sh](https://github.com/lijm48/CI-SSOD/blob/main/train.sh)、[test.sh](https://github.com/lijm48/CI-SSOD/blob/main/test.sh)、[configs](https://github.com/lijm48/CI-SSOD/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "ucas-vg/PointTinyBenchmark",
+      "folder": "PointTinyBenchmark",
+      "paper_ids": [
+        "I23-1694"
+      ],
+      "titles": [
+        "Spatial Self-Distillation for Object Detection with Inaccurate Bounding Boxes"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "SSD-Det",
+      "resolved_repo": "ucas-vg/PointTinyBenchmark",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1694\n\nSpatial Self-Distillation for Object Detection with Inaccurate Bounding Boxes\n\n- 作者实现。SSD-Det 位于同名仓库的专用分支，下载主分支时需再切换到此分支。 [作者仓库](https://github.com/ucas-vg/PointTinyBenchmark)\n- 查看 [SSD-Det 分支](https://github.com/ucas-vg/PointTinyBenchmark/tree/SSD-Det)、[README](https://github.com/ucas-vg/PointTinyBenchmark/blob/master/README.md)。[MIT](https://github.com/ucas-vg/PointTinyBenchmark/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "facebookresearch/segment-anything",
+      "folder": "segment-anything",
+      "paper_ids": [
+        "I23-0717"
+      ],
+      "titles": [
+        "Segment Anything"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "facebookresearch/segment-anything",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0717\n\nSegment Anything\n\n- 作者实现与交互演示。本仓库对应论文的原始 SAM，查看 prompt encoder、mask decoder 和提示演示。 [作者仓库](https://github.com/facebookresearch/segment-anything)\n- 查看 [README](https://github.com/facebookresearch/segment-anything/blob/main/README.md)、[linter.sh](https://github.com/facebookresearch/segment-anything/blob/main/linter.sh)、[demo](https://github.com/facebookresearch/segment-anything/tree/main/demo)。[Apache-2.0](https://github.com/facebookresearch/segment-anything/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0717\n\nSegment Anything\n\n- 作者实现与交互演示。本仓库对应论文的原始 SAM，查看 prompt encoder、mask decoder 和提示演示。 [作者仓库](https://github.com/facebookresearch/segment-anything)\n- 查看 [README](https://github.com/facebookresearch/segment-anything/blob/main/README.md)、[linter.sh](https://github.com/facebookresearch/segment-anything/blob/main/linter.sh)、[demo](https://github.com/facebookresearch/segment-anything/tree/main/demo)。[Apache-2.0](https://github.com/facebookresearch/segment-anything/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "microsoft/Moonlit",
+      "folder": "Moonlit",
+      "paper_ids": [
+        "I23-1601"
+      ],
+      "titles": [
+        "SpaceEvo: Hardware-Friendly Search Space Design for Efficient INT8 Inference"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "microsoft/Moonlit",
+      "scope_paths": [
+        "SpaceEvo"
+      ],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1601\n\nSpaceEvo: Hardware-Friendly Search Space Design for Efficient INT8 Inference\n\n- 作者实现。Moonlit 中的 SpaceEvo 包含硬件友好搜索和 INT8 对照。 [作者仓库](https://github.com/microsoft/Moonlit)\n- 查看 [SpaceEvo 模块](https://github.com/microsoft/Moonlit/tree/main/SpaceEvo)、[README](https://github.com/microsoft/Moonlit/blob/main/README.md)。[MIT](https://github.com/microsoft/Moonlit/blob/main/LICENSE)。",
+        "叶面斑块": "I23-1601\n\nSpaceEvo: Hardware-Friendly Search Space Design for Efficient INT8 Inference\n\n- 作者实现。Moonlit 中的 SpaceEvo 包含硬件友好搜索和 INT8 对照。 [作者仓库](https://github.com/microsoft/Moonlit)\n- 查看 [SpaceEvo 模块](https://github.com/microsoft/Moonlit/tree/main/SpaceEvo)、[README](https://github.com/microsoft/Moonlit/blob/main/README.md)。[MIT](https://github.com/microsoft/Moonlit/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "huawei-noah/noah-research",
+      "folder": "noah-research",
+      "paper_ids": [
+        "I23-2062"
+      ],
+      "titles": [
+        "Less is More: Focus Attention for Efficient DETR"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "huawei-noah/noah-research",
+      "scope_paths": [
+        "Focus-DETR"
+      ],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2062\n\nLess is More: Focus Attention for Efficient DETR\n\n- 作者实现。大型仓库中的 Focus-DETR 对应本论文，从该子目录的 PyTorch 配置查看 token 筛选。 [作者仓库](https://github.com/huawei-noah/noah-research)\n- 查看 [Focus-DETR 子目录](https://github.com/huawei-noah/noah-research/tree/master/Focus-DETR)、[README](https://github.com/huawei-noah/noah-research/blob/master/README.md)。许可证待核实。",
+        "叶面斑块": "I23-2062\n\nLess is More: Focus Attention for Efficient DETR\n\n- 作者实现。大型仓库中的 Focus-DETR 对应本论文，从该子目录的 PyTorch 配置查看 token 筛选。 [作者仓库](https://github.com/huawei-noah/noah-research)\n- 查看 [Focus-DETR 子目录](https://github.com/huawei-noah/noah-research/tree/master/Focus-DETR)、[README](https://github.com/huawei-noah/noah-research/blob/master/README.md)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Sense-X/Co-DETR",
+      "folder": "Co-DETR",
+      "paper_ids": [
+        "I23-2146"
+      ],
+      "titles": [
+        "DETRs with Collaborative Hybrid Assignments Training"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Sense-X/Co-DETR",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2146\n\nDETRs with Collaborative Hybrid Assignments Training\n\n- 作者实现。Co-DETR 把辅助一对多分配用于训练期提高正样本覆盖。 [作者仓库](https://github.com/Sense-X/Co-DETR)\n- 查看 [README](https://github.com/Sense-X/Co-DETR/blob/main/README.md)、[configs](https://github.com/Sense-X/Co-DETR/tree/main/configs)。[MIT](https://github.com/Sense-X/Co-DETR/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "SysCV/cascade-detr",
+      "folder": "cascade-detr",
+      "paper_ids": [
+        "I23-1865"
+      ],
+      "titles": [
+        "Cascade-DETR: Delving into High-Quality Universal Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "SysCV/cascade-detr",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1865\n\nCascade-DETR: Delving into High-Quality Universal Object Detection\n\n- 作者实现。Cascade-DETR 用级联注意力与 IoU 感知评分细化框。 [作者仓库](https://github.com/SysCV/cascade-detr)\n- 查看 [README](https://github.com/SysCV/cascade-detr/blob/main/README.md)、[cascade_dn_detr](https://github.com/SysCV/cascade-detr/tree/main/cascade_dn_detr)。[Apache-2.0](https://github.com/SysCV/cascade-detr/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "JeremyZhao1998/MRT-release",
+      "folder": "MRT-release",
+      "paper_ids": [
+        "I23-2045"
+      ],
+      "titles": [
+        "Masked Retraining Teacher-Student Framework for Domain Adaptive Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "JeremyZhao1998/MRT-release",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2045\n\nMasked Retraining Teacher-Student Framework for Domain Adaptive Object Detection\n\n- 作者实现。MRT 通过掩蔽重训缓解跨域伪框错误。 [作者仓库](https://github.com/JeremyZhao1998/MRT-release)\n- 查看 [README](https://github.com/JeremyZhao1998/MRT-release/blob/main/README.md)、[main.py](https://github.com/JeremyZhao1998/MRT-release/blob/main/main.py)、[engine.py](https://github.com/JeremyZhao1998/MRT-release/blob/main/engine.py)、[configs/def-detr-base](https://github.com/JeremyZhao1998/MRT-release/tree/main/configs/def-detr-base)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "liming-ai/AlignDet",
+      "folder": "AlignDet",
+      "paper_ids": [
+        "I23-0787"
+      ],
+      "titles": [
+        "AlignDet: Aligning Pre-training and Fine-tuning in Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "liming-ai/AlignDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0787\n\nAlignDet: Aligning Pre-training and Fine-tuning in Object Detection\n\n- 作者实现。AlignDet 将检测框与训练头配置纳入预训练对齐。 [作者仓库](https://github.com/liming-ai/AlignDet)\n- 查看 [README](https://github.com/liming-ai/AlignDet/blob/master/README.md)、[configs](https://github.com/liming-ai/AlignDet/tree/master/configs)。[Apache-2.0](https://github.com/liming-ai/AlignDet/blob/master/LICENSE.txt)。"
+      }
+    },
+    {
+      "repo": "BIVLab-USTC/DETRDistill",
+      "folder": "DETRDistill",
+      "paper_ids": [
+        "I23-0130"
+      ],
+      "titles": [
+        "DETRDistill: A Universal Knowledge Distillation Framework for DETR-families"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "BIVLab-USTC/DETRDistill",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0130\n\nDETRDistill: A Universal Knowledge Distillation Framework for DETR-families\n\n- 作者实现。先看 deformdetr_project 下的蒸馏损失与查询匹配。 [作者仓库](https://github.com/BIVLab-USTC/DETRDistill)\n- 查看 [README](https://github.com/BIVLab-USTC/DETRDistill/blob/main/README.md)、[pth_transfer.py](https://github.com/BIVLab-USTC/DETRDistill/blob/main/pth_transfer.py)、[deformdetr_project](https://github.com/BIVLab-USTC/DETRDistill/tree/main/deformdetr_project)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "TinyTigerPan/BCKD",
+      "folder": "BCKD",
+      "paper_ids": [
+        "I23-1803"
+      ],
+      "titles": [
+        "Bridging Cross-task Protocol Inconsistency for Distillation in Dense Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "TinyTigerPan/BCKD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1803\n\nBridging Cross-task Protocol Inconsistency for Distillation in Dense Object Detection\n\n- 作者实现。BCKD 对齐密集检测的分类和定位分数再蒸馏。 [作者仓库](https://github.com/TinyTigerPan/BCKD)\n- 查看 [README](https://github.com/TinyTigerPan/BCKD/blob/main/README.md)、[configs](https://github.com/TinyTigerPan/BCKD/tree/main/configs)。[Apache-2.0](https://github.com/TinyTigerPan/BCKD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "snap-research/EfficientFormer",
+      "folder": "EfficientFormer",
+      "paper_ids": [
+        "I23-0881"
+      ],
+      "titles": [
+        "Rethinking Vision Transformers for MobileNet Size and Speed"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "snap-research/EfficientFormer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0881\n\nRethinking Vision Transformers for MobileNet Size and Speed\n\n- 作者实现。EfficientFormerV2 用移动延迟约束选择稀疏注意力和卷积配置。 [作者仓库](https://github.com/snap-research/EfficientFormer)\n- 查看 [README](https://github.com/snap-research/EfficientFormer/blob/main/README.md)、[main.py](https://github.com/snap-research/EfficientFormer/blob/main/main.py)、[dist_train.sh](https://github.com/snap-research/EfficientFormer/blob/main/dist_train.sh)、[detection](https://github.com/snap-research/EfficientFormer/tree/main/detection)。[Apache-2.0](https://github.com/snap-research/EfficientFormer/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0881\n\nRethinking Vision Transformers for MobileNet Size and Speed\n\n- 作者实现。EfficientFormerV2 用移动延迟约束选择稀疏注意力和卷积配置。 [作者仓库](https://github.com/snap-research/EfficientFormer)\n- 查看 [README](https://github.com/snap-research/EfficientFormer/blob/main/README.md)、[main.py](https://github.com/snap-research/EfficientFormer/blob/main/main.py)、[dist_train.sh](https://github.com/snap-research/EfficientFormer/blob/main/dist_train.sh)、[detection](https://github.com/snap-research/EfficientFormer/tree/main/detection)。[Apache-2.0](https://github.com/snap-research/EfficientFormer/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "zhangzjn/EMO",
+      "folder": "EMO",
+      "paper_ids": [
+        "I23-2004"
+      ],
+      "titles": [
+        "Rethinking Mobile Block for Efficient Attention-based Models"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "zhangzjn/EMO",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2004\n\nRethinking Mobile Block for Efficient Attention-based Models\n\n- 作者实现。EMO 的 iRMB 把倒残差和局部注意力结合成可扩展模块。 [作者仓库](https://github.com/zhangzjn/EMO)\n- 查看 [README](https://github.com/zhangzjn/EMO/blob/main/README.md)、[run.py](https://github.com/zhangzjn/EMO/blob/main/run.py)、[configs](https://github.com/zhangzjn/EMO/tree/main/configs)。许可证待核实。",
+        "叶面斑块": "I23-2004\n\nRethinking Mobile Block for Efficient Attention-based Models\n\n- 作者实现。EMO 的 iRMB 把倒残差和局部注意力结合成可扩展模块。 [作者仓库](https://github.com/zhangzjn/EMO)\n- 查看 [README](https://github.com/zhangzjn/EMO/blob/main/README.md)、[run.py](https://github.com/zhangzjn/EMO/blob/main/run.py)、[configs](https://github.com/zhangzjn/EMO/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Amshaker/SwiftFormer",
+      "folder": "SwiftFormer",
+      "paper_ids": [
+        "I23-1325"
+      ],
+      "titles": [
+        "SwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Amshaker/SwiftFormer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1325\n\nSwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications\n\n- 作者实现。SwiftFormer 用加法注意力替代成本较高的特征交互。 [作者仓库](https://github.com/Amshaker/SwiftFormer)\n- 查看 [README](https://github.com/Amshaker/SwiftFormer/blob/main/README.md)、[main.py](https://github.com/Amshaker/SwiftFormer/blob/main/main.py)、[dist_train.sh](https://github.com/Amshaker/SwiftFormer/blob/main/dist_train.sh)、[models](https://github.com/Amshaker/SwiftFormer/tree/main/models)。[Apache-2.0](https://github.com/Amshaker/SwiftFormer/blob/main/LICENSE)。",
+        "叶面斑块": "I23-1325\n\nSwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications\n\n- 作者实现。SwiftFormer 用加法注意力替代成本较高的特征交互。 [作者仓库](https://github.com/Amshaker/SwiftFormer)\n- 查看 [README](https://github.com/Amshaker/SwiftFormer/blob/main/README.md)、[main.py](https://github.com/Amshaker/SwiftFormer/blob/main/main.py)、[dist_train.sh](https://github.com/Amshaker/SwiftFormer/blob/main/dist_train.sh)、[models](https://github.com/Amshaker/SwiftFormer/tree/main/models)。[Apache-2.0](https://github.com/Amshaker/SwiftFormer/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "alibaba/easyrobust",
+      "folder": "easyrobust",
+      "paper_ids": [
+        "I23-1078"
+      ],
+      "titles": [
+        "COCO-O: A Benchmark for Object Detectors under Natural Distribution Shifts"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "alibaba/easyrobust",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1078\n\nCOCO-O: A Benchmark for Object Detectors under Natural Distribution Shifts\n\n- 作者数据与评估工具。COCO-O 在 benchmarks/coco_o，适合参考自然域移子集和评价方式。 [作者仓库](https://github.com/alibaba/easyrobust)\n- 查看 [COCO-O 数据及评估](https://github.com/alibaba/easyrobust/tree/main/benchmarks/coco_o)、[README](https://github.com/alibaba/easyrobust/blob/main/README.md)。[Apache-2.0](https://github.com/alibaba/easyrobust/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "AFeng-x/SMT",
+      "folder": "SMT",
+      "paper_ids": [
+        "I23-0933"
+      ],
+      "titles": [
+        "Scale-Aware Modulation Meet Transformer"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "AFeng-x/SMT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0933\n\nScale-Aware Modulation Meet Transformer\n\n- 作者实现。SMT 用尺度感知调制和跨尺度上下文构建混合骨干。 [作者仓库](https://github.com/AFeng-x/SMT)\n- 查看 [README](https://github.com/AFeng-x/SMT/blob/main/README.md)、[main.py](https://github.com/AFeng-x/SMT/blob/main/main.py)、[utils.py](https://github.com/AFeng-x/SMT/blob/main/utils.py)、[configs/smt](https://github.com/AFeng-x/SMT/tree/main/configs/smt)。[MIT](https://github.com/AFeng-x/SMT/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0933\n\nScale-Aware Modulation Meet Transformer\n\n- 作者实现。SMT 用尺度感知调制和跨尺度上下文构建混合骨干。 [作者仓库](https://github.com/AFeng-x/SMT)\n- 查看 [README](https://github.com/AFeng-x/SMT/blob/main/README.md)、[main.py](https://github.com/AFeng-x/SMT/blob/main/main.py)、[utils.py](https://github.com/AFeng-x/SMT/blob/main/utils.py)、[configs/smt](https://github.com/AFeng-x/SMT/tree/main/configs/smt)。[MIT](https://github.com/AFeng-x/SMT/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ShoufaChen/DiffusionDet",
+      "folder": "DiffusionDet",
+      "paper_ids": [
+        "I23-0155"
+      ],
+      "titles": [
+        "DiffusionDet: Diffusion Model for Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "ShoufaChen/DiffusionDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0155\n\nDiffusionDet: Diffusion Model for Object Detection\n\n- 作者实现。DiffusionDet 允许按阶段细化目标框并改变候选量。 [作者仓库](https://github.com/ShoufaChen/DiffusionDet)\n- 查看 [README](https://github.com/ShoufaChen/DiffusionDet/blob/main/README.md)、[train_net.py](https://github.com/ShoufaChen/DiffusionDet/blob/main/train_net.py)、[demo.py](https://github.com/ShoufaChen/DiffusionDet/blob/main/demo.py)、[configs](https://github.com/ShoufaChen/DiffusionDet/tree/main/configs)。[含非商业条款，详见仓库许可](https://github.com/ShoufaChen/DiffusionDet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "dongnana777/Long-tailed-object-detection",
+      "folder": "Long-tailed-object-detection",
+      "paper_ids": [
+        "I23-0312"
+      ],
+      "titles": [
+        "Boosting Long-tailed Object Detection via Step-wise Learning on Smooth-tail Data"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "dongnana777/Long-tailed-object-detection",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0312\n\nBoosting Long-tailed Object Detection via Step-wise Learning on Smooth-tail Data\n\n- 作者实现。平滑长尾分布并分步学习稀少检测组。 [作者仓库](https://github.com/dongnana777/Long-tailed-object-detection)\n- 查看 [README](https://github.com/dongnana777/Long-tailed-object-detection/blob/main/README.md)、[main.py](https://github.com/dongnana777/Long-tailed-object-detection/blob/main/main.py)、[main_base.py](https://github.com/dongnana777/Long-tailed-object-detection/blob/main/main_base.py)、[configs](https://github.com/dongnana777/Long-tailed-object-detection/tree/main/configs)。[Apache-2.0](https://github.com/dongnana777/Long-tailed-object-detection/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "hikvision-research/opera",
+      "folder": "opera",
+      "paper_ids": [
+        "I23-0813"
+      ],
+      "titles": [
+        "Distilling DETR with Visual-Linguistic Knowledge for Open-Vocabulary Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "hikvision-research/opera",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0813\n\nDistilling DETR with Visual-Linguistic Knowledge for Open-Vocabulary Object Detection\n\n- 作者实现。作者仓库包含开放词表检测实现，查 DK-DETR 关联配置与关系蒸馏模块。 [作者仓库](https://github.com/hikvision-research/opera)\n- 查看 [README](https://github.com/hikvision-research/opera/blob/main/README.md)、[configs](https://github.com/hikvision-research/opera/tree/main/configs)。[Apache-2.0](https://github.com/hikvision-research/opera/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "impiga/Plain-DETR",
+      "folder": "Plain-DETR",
+      "paper_ids": [
+        "I23-0919"
+      ],
+      "titles": [
+        "DETR Does Not Need Multi-Scale or Locality Design"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "impiga/Plain-DETR",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0919\n\nDETR Does Not Need Multi-Scale or Locality Design\n\n- 作者实现。Plain DETR 的框相对位置偏置在单尺度注意力中编码定位。 [作者仓库](https://github.com/impiga/Plain-DETR)\n- 查看 [README](https://github.com/impiga/Plain-DETR/blob/main/README.md)、[main.py](https://github.com/impiga/Plain-DETR/blob/main/main.py)、[engine.py](https://github.com/impiga/Plain-DETR/blob/main/engine.py)、[configs](https://github.com/impiga/Plain-DETR/tree/main/configs)。[MIT](https://github.com/impiga/Plain-DETR/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "LiewFeng/imTED",
+      "folder": "imTED",
+      "paper_ids": [
+        "I23-0968"
+      ],
+      "titles": [
+        "Integrally Migrating Pre-trained Transformer Encoder-decoders for Visual Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "LiewFeng/imTED",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0968\n\nIntegrally Migrating Pre-trained Transformer Encoder-decoders for Visual Object Detection\n\n- 作者实现。imTED 把预训练编码器和解码器一起迁入检测架构。 [作者仓库](https://github.com/LiewFeng/imTED)\n- 查看 [README](https://github.com/LiewFeng/imTED/blob/main/README.md)、[configs](https://github.com/LiewFeng/imTED/tree/main/configs)。[Apache-2.0](https://github.com/LiewFeng/imTED/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "LeapLabTHU/ARC",
+      "folder": "ARC",
+      "paper_ids": [
+        "I23-1223"
+      ],
+      "titles": [
+        "Adaptive Rotated Convolution for Rotated Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "LeapLabTHU/ARC",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1223\n\nAdaptive Rotated Convolution for Rotated Object Detection\n\n- 作者实现。ARC 用旋转条件卷积处理任意方向的对象。 [作者仓库](https://github.com/LeapLabTHU/ARC)\n- 查看 [README](https://github.com/LeapLabTHU/ARC/blob/main/README.md)、[configs](https://github.com/LeapLabTHU/ARC/tree/main/configs)。[Apache-2.0](https://github.com/LeapLabTHU/ARC/blob/main/LICENSE)。",
+        "叶面斑块": "I23-1223\n\nAdaptive Rotated Convolution for Rotated Object Detection\n\n- 作者实现。ARC 用旋转条件卷积处理任意方向的对象。 [作者仓库](https://github.com/LeapLabTHU/ARC)\n- 查看 [README](https://github.com/LeapLabTHU/ARC/blob/main/README.md)、[configs](https://github.com/LeapLabTHU/ARC/tree/main/configs)。[Apache-2.0](https://github.com/LeapLabTHU/ARC/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Yinyf0804/CBL-WSOD",
+      "folder": "CBL-WSOD",
+      "paper_ids": [
+        "I23-1885"
+      ],
+      "titles": [
+        "Cyclic-Bootstrap Labeling for Weakly Supervised Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Yinyf0804/CBL-WSOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1885\n\nCyclic-Bootstrap Labeling for Weakly Supervised Object Detection\n\n- 作者实现。循环自举细化图像级标注下的候选框。 [作者仓库](https://github.com/Yinyf0804/CBL-WSOD)\n- 查看 [README](https://github.com/Yinyf0804/CBL-WSOD/blob/main/README.md)、[configs](https://github.com/Yinyf0804/CBL-WSOD/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "hanyangclarence/SILT",
+      "folder": "SILT",
+      "paper_ids": [
+        "I23-1845"
+      ],
+      "titles": [
+        "SILT: Shadow-aware Iterative Label Tuning for Learning to Detect Shadows from Noisy Labels"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "hanyangclarence/SILT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1845\n\nSILT: Shadow-aware Iterative Label Tuning for Learning to Detect Shadows from Noisy Labels\n\n- 作者实现。SILT 用阴影增强和标签迭代估计错标。 [作者仓库](https://github.com/hanyangclarence/SILT)\n- 查看 [README](https://github.com/hanyangclarence/SILT/blob/main/README.md)、[infer.py](https://github.com/hanyangclarence/SILT/blob/main/infer.py)、[train.py](https://github.com/hanyangclarence/SILT/blob/main/train.py)、[configs](https://github.com/hanyangclarence/SILT/tree/main/configs)。许可证待核实。",
+        "叶面斑块": "I23-1845\n\nSILT: Shadow-aware Iterative Label Tuning for Learning to Detect Shadows from Noisy Labels\n\n- 作者实现。SILT 用阴影增强和标签迭代估计错标。 [作者仓库](https://github.com/hanyangclarence/SILT)\n- 查看 [README](https://github.com/hanyangclarence/SILT/blob/main/README.md)、[infer.py](https://github.com/hanyangclarence/SILT/blob/main/infer.py)、[train.py](https://github.com/hanyangclarence/SILT/blob/main/train.py)、[configs](https://github.com/hanyangclarence/SILT/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "mala-lab/ADShift",
+      "folder": "ADShift",
+      "paper_ids": [
+        "I23-0106"
+      ],
+      "titles": [
+        "Anomaly Detection under Distribution Shift"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "mala-lab/ADShift",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0106\n\nAnomaly Detection under Distribution Shift\n\n- 作者实现。构造分布变化的异常检测评估，检验小斑定位稳健性。 [作者仓库](https://github.com/mala-lab/ADShift)\n- 查看 [README](https://github.com/mala-lab/ADShift/blob/main/README.md)、[train_PACS_DINL.py](https://github.com/mala-lab/ADShift/blob/main/train_PACS_DINL.py)、[train_mvtec_DINL.py](https://github.com/mala-lab/ADShift/blob/main/train_mvtec_DINL.py)。许可证待核实。",
+        "叶面斑块": "I23-0106\n\nAnomaly Detection under Distribution Shift\n\n- 作者实现。构造分布变化的异常检测评估，检验小斑定位稳健性。 [作者仓库](https://github.com/mala-lab/ADShift)\n- 查看 [README](https://github.com/mala-lab/ADShift/blob/main/README.md)、[train_PACS_DINL.py](https://github.com/mala-lab/ADShift/blob/main/train_PACS_DINL.py)、[train_mvtec_DINL.py](https://github.com/mala-lab/ADShift/blob/main/train_mvtec_DINL.py)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "zkkli/I-ViT",
+      "folder": "I-ViT",
+      "paper_ids": [
+        "I23-0838"
+      ],
+      "titles": [
+        "I-ViT: Integer-only Quantization for Efficient Vision Transformer Inference"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "zkkli/I-ViT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0838\n\nI-ViT: Integer-only Quantization for Efficient Vision Transformer Inference\n\n- 作者实现。I-ViT 用整数近似替换易引发精度损失的非线性算子。 [作者仓库](https://github.com/zkkli/I-ViT)\n- 查看 [README](https://github.com/zkkli/I-ViT/blob/main/README.md)、[quant_train.py](https://github.com/zkkli/I-ViT/blob/main/quant_train.py)、[models](https://github.com/zkkli/I-ViT/tree/main/models)。[Apache-2.0](https://github.com/zkkli/I-ViT/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0838\n\nI-ViT: Integer-only Quantization for Efficient Vision Transformer Inference\n\n- 作者实现。I-ViT 用整数近似替换易引发精度损失的非线性算子。 [作者仓库](https://github.com/zkkli/I-ViT)\n- 查看 [README](https://github.com/zkkli/I-ViT/blob/main/README.md)、[quant_train.py](https://github.com/zkkli/I-ViT/blob/main/quant_train.py)、[models](https://github.com/zkkli/I-ViT/tree/main/models)。[Apache-2.0](https://github.com/zkkli/I-ViT/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "enyac-group/evol-q",
+      "folder": "evol-q",
+      "paper_ids": [
+        "I23-0385"
+      ],
+      "titles": [
+        "Jumping through Local Minima: Quantization in the Loss Landscape of Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "enyac-group/evol-q",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0385\n\nJumping through Local Minima: Quantization in the Loss Landscape of Vision Transformers\n\n- 作者实现。按块搜索量化比例绕过低比特局部坏点。 [作者仓库](https://github.com/enyac-group/evol-q)\n- 查看 [README](https://github.com/enyac-group/evol-q/blob/main/README.md)、[main.py](https://github.com/enyac-group/evol-q/blob/main/main.py)、[misc.py](https://github.com/enyac-group/evol-q/blob/main/misc.py)、[models](https://github.com/enyac-group/evol-q/tree/main/models)。[Apache-2.0](https://github.com/enyac-group/evol-q/blob/main/LICENSE)。",
+        "叶面斑块": "I23-0385\n\nJumping through Local Minima: Quantization in the Loss Landscape of Vision Transformers\n\n- 作者实现。按块搜索量化比例绕过低比特局部坏点。 [作者仓库](https://github.com/enyac-group/evol-q)\n- 查看 [README](https://github.com/enyac-group/evol-q/blob/main/README.md)、[main.py](https://github.com/enyac-group/evol-q/blob/main/main.py)、[misc.py](https://github.com/enyac-group/evol-q/blob/main/misc.py)、[models](https://github.com/enyac-group/evol-q/tree/main/models)。[Apache-2.0](https://github.com/enyac-group/evol-q/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "sunggo/APIB",
+      "folder": "APIB",
+      "paper_ids": [
+        "I23-0455"
+      ],
+      "titles": [
+        "Automatic Network Pruning via Hilbert-Schmidt Independence Criterion Lasso under Information Bottleneck Principle"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "sunggo/APIB",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0455\n\nAutomatic Network Pruning via Hilbert-Schmidt Independence Criterion Lasso under Information Bottleneck Principle\n\n- 作者实现。信息瓶颈和 HSIC Lasso 筛选可删通道。 [作者仓库](https://github.com/sunggo/APIB)\n- 查看 [README](https://github.com/sunggo/APIB/blob/master/README.md)、[main.py](https://github.com/sunggo/APIB/blob/master/main.py)、[prune.py](https://github.com/sunggo/APIB/blob/master/prune.py)、[dataset](https://github.com/sunggo/APIB/tree/master/dataset)。许可证待核实。",
+        "叶面斑块": "I23-0455\n\nAutomatic Network Pruning via Hilbert-Schmidt Independence Criterion Lasso under Information Bottleneck Principle\n\n- 作者实现。信息瓶颈和 HSIC Lasso 筛选可删通道。 [作者仓库](https://github.com/sunggo/APIB)\n- 查看 [README](https://github.com/sunggo/APIB/blob/master/README.md)、[main.py](https://github.com/sunggo/APIB/blob/master/main.py)、[prune.py](https://github.com/sunggo/APIB/blob/master/prune.py)、[dataset](https://github.com/sunggo/APIB/tree/master/dataset)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Akimoto-Cris/RD_PRUNE",
+      "folder": "RD_PRUNE",
+      "paper_ids": [
+        "I23-1753"
+      ],
+      "titles": [
+        "Efficient Joint Optimization of Layer-Adaptive Weight Pruning in Deep Neural Networks"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Akimoto-Cris/RD_PRUNE",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1753\n\nEfficient Joint Optimization of Layer-Adaptive Weight Pruning in Deep Neural Networks\n\n- 作者实现。按跨层影响分配权重裁剪比例。 [作者仓库](https://github.com/Akimoto-Cris/RD_PRUNE)\n- 查看 [README](https://github.com/Akimoto-Cris/RD_PRUNE/blob/main/README.md)、[iterate.py](https://github.com/Akimoto-Cris/RD_PRUNE/blob/main/iterate.py)、[tools](https://github.com/Akimoto-Cris/RD_PRUNE/tree/main/tools)。许可证待核实。",
+        "叶面斑块": "I23-1753\n\nEfficient Joint Optimization of Layer-Adaptive Weight Pruning in Deep Neural Networks\n\n- 作者实现。按跨层影响分配权重裁剪比例。 [作者仓库](https://github.com/Akimoto-Cris/RD_PRUNE)\n- 查看 [README](https://github.com/Akimoto-Cris/RD_PRUNE/blob/main/README.md)、[iterate.py](https://github.com/Akimoto-Cris/RD_PRUNE/blob/main/iterate.py)、[tools](https://github.com/Akimoto-Cris/RD_PRUNE/tree/main/tools)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "yzd-v/cls_KD",
+      "folder": "cls_KD",
+      "paper_ids": [
+        "I23-1818"
+      ],
+      "titles": [
+        "From Knowledge Distillation to Self-Knowledge Distillation: A Unified Approach with Normalized Loss and Customized Soft Labels"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "1.0",
+      "resolved_repo": "yzd-v/cls_KD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1818\n\nFrom Knowledge Distillation to Self-Knowledge Distillation: A Unified Approach with Normalized Loss and Customized Soft Labels\n\n- 作者实现。统一归一化蒸馏与自蒸馏软标签。 [作者仓库](https://github.com/yzd-v/cls_KD)\n- 查看 [README](https://github.com/yzd-v/cls_KD/blob/1.0/README.md)、[pth_transfer.py](https://github.com/yzd-v/cls_KD/blob/1.0/pth_transfer.py)、[configs](https://github.com/yzd-v/cls_KD/tree/1.0/configs)。[Apache-2.0](https://github.com/yzd-v/cls_KD/blob/1.0/LICENSE)。",
+        "叶面斑块": "I23-1818\n\nFrom Knowledge Distillation to Self-Knowledge Distillation: A Unified Approach with Normalized Loss and Customized Soft Labels\n\n- 作者实现。统一归一化蒸馏与自蒸馏软标签。 [作者仓库](https://github.com/yzd-v/cls_KD)\n- 查看 [README](https://github.com/yzd-v/cls_KD/blob/1.0/README.md)、[pth_transfer.py](https://github.com/yzd-v/cls_KD/blob/1.0/pth_transfer.py)、[configs](https://github.com/yzd-v/cls_KD/tree/1.0/configs)。[Apache-2.0](https://github.com/yzd-v/cls_KD/blob/1.0/LICENSE)。"
+      }
+    },
+    {
+      "repo": "penghui-yang/L2D",
+      "folder": "L2D",
+      "paper_ids": [
+        "I23-1833"
+      ],
+      "titles": [
+        "Multi-Label Knowledge Distillation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "penghui-yang/L2D",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1833\n\nMulti-Label Knowledge Distillation\n\n- 作者实现。多标签蒸馏独立传递各标签的置信关系。 [作者仓库](https://github.com/penghui-yang/L2D)\n- 查看 [README](https://github.com/penghui-yang/L2D/blob/master/README.md)、[main.py](https://github.com/penghui-yang/L2D/blob/master/main.py)、[train.py](https://github.com/penghui-yang/L2D/blob/master/train.py)、[configs/coco](https://github.com/penghui-yang/L2D/tree/master/configs/coco)。[MIT](https://github.com/penghui-yang/L2D/blob/master/LICENSE)。",
+        "叶面斑块": "I23-1833\n\nMulti-Label Knowledge Distillation\n\n- 作者实现。多标签蒸馏独立传递各标签的置信关系。 [作者仓库](https://github.com/penghui-yang/L2D)\n- 查看 [README](https://github.com/penghui-yang/L2D/blob/master/README.md)、[main.py](https://github.com/penghui-yang/L2D/blob/master/main.py)、[train.py](https://github.com/penghui-yang/L2D/blob/master/train.py)、[configs/coco](https://github.com/penghui-yang/L2D/tree/master/configs/coco)。[MIT](https://github.com/penghui-yang/L2D/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Zzzzz1/CSKD",
+      "folder": "CSKD",
+      "paper_ids": [
+        "I23-2030"
+      ],
+      "titles": [
+        "Cumulative Spatial Knowledge Distillation for Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Zzzzz1/CSKD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2030\n\nCumulative Spatial Knowledge Distillation for Vision Transformers\n\n- 作者实现。累计空间知识蒸馏吸收卷积教师的局部结构。 [作者仓库](https://github.com/Zzzzz1/CSKD)\n- 查看 [README](https://github.com/Zzzzz1/CSKD/blob/main/README.md)、[main.py](https://github.com/Zzzzz1/CSKD/blob/main/main.py)、[configs](https://github.com/Zzzzz1/CSKD/tree/main/configs)。[MIT](https://github.com/Zzzzz1/CSKD/blob/main/LICENSE)。",
+        "叶面斑块": "I23-2030\n\nCumulative Spatial Knowledge Distillation for Vision Transformers\n\n- 作者实现。累计空间知识蒸馏吸收卷积教师的局部结构。 [作者仓库](https://github.com/Zzzzz1/CSKD)\n- 查看 [README](https://github.com/Zzzzz1/CSKD/blob/main/README.md)、[main.py](https://github.com/Zzzzz1/CSKD/blob/main/main.py)、[configs](https://github.com/Zzzzz1/CSKD/tree/main/configs)。[MIT](https://github.com/Zzzzz1/CSKD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "YilongLv/AID",
+      "folder": "AID",
+      "paper_ids": [
+        "I23-1048"
+      ],
+      "titles": [
+        "Anchor-Intermediate Detector: Decoupling and Coupling Bounding Boxes for Accurate Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "YilongLv/AID",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1048\n\nAnchor-Intermediate Detector: Decoupling and Coupling Bounding Boxes for Accurate Object Detection\n\n- 作者实现。AID 使用中间框解耦位置再耦合边界回归。 [作者仓库](https://github.com/YilongLv/AID)\n- 查看 [README](https://github.com/YilongLv/AID/blob/main/README.md)、[configs](https://github.com/YilongLv/AID/tree/main/configs)。[Apache-2.0](https://github.com/YilongLv/AID/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "MCG-NJU/StageInteractor",
+      "folder": "StageInteractor",
+      "paper_ids": [
+        "I23-1472"
+      ],
+      "titles": [
+        "StageInteractor: Query-based Object Detector with Cross-stage Interaction"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "MCG-NJU/StageInteractor",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1472\n\nStageInteractor: Query-based Object Detector with Cross-stage Interaction\n\n- 作者实现。跨阶段交换目标查询特征，缓解级联信息断开。 [作者仓库](https://github.com/MCG-NJU/StageInteractor)\n- 查看 [README](https://github.com/MCG-NJU/StageInteractor/blob/main/Readme.md)、[test_module.py](https://github.com/MCG-NJU/StageInteractor/blob/main/test_module.py)、[configs](https://github.com/MCG-NJU/StageInteractor/tree/main/configs)。[Apache-2.0](https://github.com/MCG-NJU/StageInteractor/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "bravezzzzzz/RecursiveDet",
+      "folder": "RecursiveDet",
+      "paper_ids": [
+        "I23-2050"
+      ],
+      "titles": [
+        "RecursiveDet: End-to-End Region-based Recursive Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "bravezzzzzz/RecursiveDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2050\n\nRecursiveDet: End-to-End Region-based Recursive Object Detection\n\n- 作者实现。RecursiveDet 在级联框解码中复用共享参数。 [作者仓库](https://github.com/bravezzzzzz/RecursiveDet)\n- 查看 [README](https://github.com/bravezzzzzz/RecursiveDet/blob/main/README.md)、[configs](https://github.com/bravezzzzzz/RecursiveDet/tree/main/configs)。[MIT](https://github.com/bravezzzzzz/RecursiveDet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "hustvl/MIMDet",
+      "folder": "MIMDet",
+      "paper_ids": [
+        "I23-0366"
+      ],
+      "titles": [
+        "Unleashing Vanilla Vision Transformer with Masked Image Modeling for Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "hustvl/MIMDet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0366\n\nUnleashing Vanilla Vision Transformer with Masked Image Modeling for Object Detection\n\n- 作者实现。MIMDet 用掩码图像预训练编码器适配框检测。 [作者仓库](https://github.com/hustvl/MIMDet)\n- 查看 [README](https://github.com/hustvl/MIMDet/blob/main/README.md)、[lazyconfig_train_net.py](https://github.com/hustvl/MIMDet/blob/main/lazyconfig_train_net.py)、[configs](https://github.com/hustvl/MIMDet/tree/main/configs)。[MIT](https://github.com/hustvl/MIMDet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Yanghao-Wang/RandBox",
+      "folder": "RandBox",
+      "paper_ids": [
+        "I23-1588"
+      ],
+      "titles": [
+        "Random Boxes Are Open-world Object Detectors"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Yanghao-Wang/RandBox",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1588\n\nRandom Boxes Are Open-world Object Detectors\n\n- 作者实现。用随机框和位置分类估计未知对象先验。 [作者仓库](https://github.com/Yanghao-Wang/RandBox)\n- 查看 [README](https://github.com/Yanghao-Wang/RandBox/blob/main/README.md)、[run.sh](https://github.com/Yanghao-Wang/RandBox/blob/main/run.sh)、[run_eval.sh](https://github.com/Yanghao-Wang/RandBox/blob/main/run_eval.sh)、[configs](https://github.com/Yanghao-Wang/RandBox/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "EricZsy/ROG",
+      "folder": "ROG",
+      "paper_ids": [
+        "I23-2002"
+      ],
+      "titles": [
+        "Reconciling Object-Level and Global-Level Objectives for Long-Tail Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "EricZsy/ROG",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2002\n\nReconciling Object-Level and Global-Level Objectives for Long-Tail Detection\n\n- 作者实现。联合实例和全局排序目标缓解长尾类别低分。 [作者仓库](https://github.com/EricZsy/ROG)\n- 查看 [README](https://github.com/EricZsy/ROG/blob/main/README.md)、[configs](https://github.com/EricZsy/ROG/tree/main/configs)。[Apache-2.0](https://github.com/EricZsy/ROG/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "tiankongzhang/NSA",
+      "folder": "NSA",
+      "paper_ids": [
+        "I23-2108"
+      ],
+      "titles": [
+        "Unsupervised Domain Adaptive Detection with Network Stability Analysis"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "tiankongzhang/NSA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2108\n\nUnsupervised Domain Adaptive Detection with Network Stability Analysis\n\n- 作者实现。用网络稳定性分析挑选无标目标域训练样本。 [作者仓库](https://github.com/tiankongzhang/NSA)\n- 查看 [README](https://github.com/tiankongzhang/NSA/blob/master/README.md)、[dis_test-nsa.py](https://github.com/tiankongzhang/NSA/blob/master/dis_test-nsa.py)、[configs](https://github.com/tiankongzhang/NSA/tree/master/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "taohan10200/STEERER",
+      "folder": "STEERER",
+      "paper_ids": [
+        "I23-0494"
+      ],
+      "titles": [
+        "STEERER: Resolving Scale Variations for Counting and Localization via Selective Inheritance Learning"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "taohan10200/STEERER",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0494\n\nSTEERER: Resolving Scale Variations for Counting and Localization via Selective Inheritance Learning\n\n- 作者实现。STEERER 按尺度选择继承的特征用来定位密集对象。 [作者仓库](https://github.com/taohan10200/STEERER)\n- 查看 [README](https://github.com/taohan10200/STEERER/blob/main/README.md)、[train.sh](https://github.com/taohan10200/STEERER/blob/main/train.sh)、[slurm_train.sh](https://github.com/taohan10200/STEERER/blob/main/slurm_train.sh)、[configs](https://github.com/taohan10200/STEERER/tree/main/configs)。[MIT](https://github.com/taohan10200/STEERER/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "lingeringlight/DomainDrop",
+      "folder": "DomainDrop",
+      "paper_ids": [
+        "I23-2477"
+      ],
+      "titles": [
+        "DomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "lingeringlight/DomainDrop",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2477\n\nDomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization\n\n- 作者实现。DomainDrop 按域敏感度抑制部分通道，减轻拍摄条件依赖。 [作者仓库](https://github.com/lingeringlight/DomainDrop)\n- 查看 [README](https://github.com/lingeringlight/DomainDrop/blob/main/README.md)、[train.sh](https://github.com/lingeringlight/DomainDrop/blob/main/train.sh)、[train_domain.py](https://github.com/lingeringlight/DomainDrop/blob/main/train_domain.py)、[loss](https://github.com/lingeringlight/DomainDrop/tree/main/loss)。许可证待核实。",
+        "叶面斑块": "I23-2477\n\nDomainDrop: Suppressing Domain-Sensitive Channels for Domain Generalization\n\n- 作者实现。DomainDrop 按域敏感度抑制部分通道，减轻拍摄条件依赖。 [作者仓库](https://github.com/lingeringlight/DomainDrop)\n- 查看 [README](https://github.com/lingeringlight/DomainDrop/blob/main/README.md)、[train.sh](https://github.com/lingeringlight/DomainDrop/blob/main/train.sh)、[train_domain.py](https://github.com/lingeringlight/DomainDrop/blob/main/train_domain.py)、[loss](https://github.com/lingeringlight/DomainDrop/tree/main/loss)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "xuke225/EQ-Net",
+      "folder": "EQ-Net",
+      "paper_ids": [
+        "I23-1755"
+      ],
+      "titles": [
+        "EQ-Net: Elastic Quantization Neural Networks"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "xuke225/EQ-Net",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1755\n\nEQ-Net: Elastic Quantization Neural Networks\n\n- 作者实现。EQ-Net 以同一训练模型覆盖多种量化配置。 [作者仓库](https://github.com/xuke225/EQ-Net)\n- 查看 [README](https://github.com/xuke225/EQ-Net/blob/main/README.md)、[configs](https://github.com/xuke225/EQ-Net/tree/main/configs)。许可证待核实。",
+        "叶面斑块": "I23-1755\n\nEQ-Net: Elastic Quantization Neural Networks\n\n- 作者实现。EQ-Net 以同一训练模型覆盖多种量化配置。 [作者仓库](https://github.com/xuke225/EQ-Net)\n- 查看 [README](https://github.com/xuke225/EQ-Net/blob/main/README.md)、[configs](https://github.com/xuke225/EQ-Net/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "OpenGVLab/DiffRate",
+      "folder": "DiffRate",
+      "paper_ids": [
+        "I23-0154"
+      ],
+      "titles": [
+        "DiffRate : Differentiable Compression Rate for Efficient Vision Transformers"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "OpenGVLab/DiffRate",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0154\n\nDiffRate : Differentiable Compression Rate for Efficient Vision Transformers\n\n- 作者实现。DiffRate 学习各层 token 的保留与合并比例。 [作者仓库](https://github.com/OpenGVLab/DiffRate)\n- 查看 [README](https://github.com/OpenGVLab/DiffRate/blob/main/README.md)、[main.py](https://github.com/OpenGVLab/DiffRate/blob/main/main.py)、[models_mae.py](https://github.com/OpenGVLab/DiffRate/blob/main/models_mae.py)、[DiffRate](https://github.com/OpenGVLab/DiffRate/tree/main/DiffRate)。许可证待核实。",
+        "叶面斑块": "I23-0154\n\nDiffRate : Differentiable Compression Rate for Efficient Vision Transformers\n\n- 作者实现。DiffRate 学习各层 token 的保留与合并比例。 [作者仓库](https://github.com/OpenGVLab/DiffRate)\n- 查看 [README](https://github.com/OpenGVLab/DiffRate/blob/main/README.md)、[main.py](https://github.com/OpenGVLab/DiffRate/blob/main/main.py)、[models_mae.py](https://github.com/OpenGVLab/DiffRate/blob/main/models_mae.py)、[DiffRate](https://github.com/OpenGVLab/DiffRate/tree/main/DiffRate)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "hkzhang-git/FcaFormer",
+      "folder": "FcaFormer",
+      "paper_ids": [
+        "I23-1965"
+      ],
+      "titles": [
+        "Fcaformer: Forward Cross Attention in Hybrid Vision Transformer"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "hkzhang-git/FcaFormer",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1965\n\nFcaformer: Forward Cross Attention in Hybrid Vision Transformer\n\n- 作者实现。FcaFormer 以跨层交叉注意力复用上下文。 [作者仓库](https://github.com/hkzhang-git/FcaFormer)\n- 查看 [README](https://github.com/hkzhang-git/FcaFormer/blob/main/README.md)、[object_detection](https://github.com/hkzhang-git/FcaFormer/tree/main/object_detection)。许可证待核实。",
+        "叶面斑块": "I23-1965\n\nFcaformer: Forward Cross Attention in Hybrid Vision Transformer\n\n- 作者实现。FcaFormer 以跨层交叉注意力复用上下文。 [作者仓库](https://github.com/hkzhang-git/FcaFormer)\n- 查看 [README](https://github.com/hkzhang-git/FcaFormer/blob/main/README.md)、[object_detection](https://github.com/hkzhang-git/FcaFormer/tree/main/object_detection)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "megvii-research/mdistiller",
+      "folder": "mdistiller",
+      "paper_ids": [
+        "I23-2033"
+      ],
+      "titles": [
+        "DOT: A Distillation-Oriented Trainer"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "megvii-research/mdistiller",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-2033\n\nDOT: A Distillation-Oriented Trainer\n\n- 作者实现。DOT 分开平衡任务损失和蒸馏损失的更新。 [作者仓库](https://github.com/megvii-research/mdistiller)\n- 查看 [README](https://github.com/megvii-research/mdistiller/blob/master/README.md)、[configs](https://github.com/megvii-research/mdistiller/tree/master/configs)。[Apache-2.0](https://github.com/megvii-research/mdistiller/blob/master/LICENSE)。",
+        "叶面斑块": "I23-2033\n\nDOT: A Distillation-Oriented Trainer\n\n- 作者实现。DOT 分开平衡任务损失和蒸馏损失的更新。 [作者仓库](https://github.com/megvii-research/mdistiller)\n- 查看 [README](https://github.com/megvii-research/mdistiller/blob/master/README.md)、[configs](https://github.com/megvii-research/mdistiller/tree/master/configs)。[Apache-2.0](https://github.com/megvii-research/mdistiller/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "RoryShao/DFKD-FGVC",
+      "folder": "DFKD-FGVC",
+      "paper_ids": [
+        "I23-1332"
+      ],
+      "titles": [
+        "Data-free Knowledge Distillation for Fine-grained Visual Categorization"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "RoryShao/DFKD-FGVC",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-1332\n\nData-free Knowledge Distillation for Fine-grained Visual Categorization\n\n- 作者实现。无原图时用细粒度合成数据做蒸馏。 [作者仓库](https://github.com/RoryShao/DFKD-FGVC)\n- 查看 [README](https://github.com/RoryShao/DFKD-FGVC/blob/main/README.md)、[dataloader.py](https://github.com/RoryShao/DFKD-FGVC/blob/main/dataloader.py)。许可证待核实。",
+        "叶面斑块": "I23-1332\n\nData-free Knowledge Distillation for Fine-grained Visual Categorization\n\n- 作者实现。无原图时用细粒度合成数据做蒸馏。 [作者仓库](https://github.com/RoryShao/DFKD-FGVC)\n- 查看 [README](https://github.com/RoryShao/DFKD-FGVC/blob/main/README.md)、[dataloader.py](https://github.com/RoryShao/DFKD-FGVC/blob/main/dataloader.py)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Xilinx/brevitas",
+      "folder": "brevitas",
+      "paper_ids": [
+        "I23-0257"
+      ],
+      "titles": [
+        "A2Q: Accumulator-Aware Quantization with Guaranteed Overflow Avoidance"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "Xilinx/brevitas",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "I23-0257\n\nA2Q: Accumulator-Aware Quantization with Guaranteed Overflow Avoidance\n\n- 作者组件。Brevitas 为量化工具仓库，按 README 查 A2Q 的累加器和网络量化配置。 [作者仓库](https://github.com/Xilinx/brevitas)\n- 查看 [README](https://github.com/Xilinx/brevitas/blob/master/README.md)、[noxfile.py](https://github.com/Xilinx/brevitas/blob/master/noxfile.py)、[docsrc](https://github.com/Xilinx/brevitas/tree/master/docsrc)。[BSD，具体条款见文件](https://github.com/Xilinx/brevitas/blob/master/LICENSE)。",
+        "叶面斑块": "I23-0257\n\nA2Q: Accumulator-Aware Quantization with Guaranteed Overflow Avoidance\n\n- 作者组件。Brevitas 为量化工具仓库，按 README 查 A2Q 的累加器和网络量化配置。 [作者仓库](https://github.com/Xilinx/brevitas)\n- 查看 [README](https://github.com/Xilinx/brevitas/blob/master/README.md)、[noxfile.py](https://github.com/Xilinx/brevitas/blob/master/noxfile.py)、[docsrc](https://github.com/Xilinx/brevitas/tree/master/docsrc)。[BSD，具体条款见文件](https://github.com/Xilinx/brevitas/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "hujiecpp/PAIS",
+      "folder": "PAIS",
+      "paper_ids": [
+        "I23-0554"
+      ],
+      "titles": [
+        "Pseudo-label Alignment for Semi-supervised Instance Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "hujiecpp/PAIS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0554\n\nPseudo-label Alignment for Semi-supervised Instance Segmentation\n\n- 作者实现。从 configs 和半监督训练模块定位伪掩膜质量与分类置信对齐。 [作者仓库](https://github.com/hujiecpp/PAIS)\n- 查看 [README](https://github.com/hujiecpp/PAIS/blob/main/README.md)、[configs](https://github.com/hujiecpp/PAIS/tree/main/configs)。[MIT](https://github.com/hujiecpp/PAIS/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "LiWentomng/Point2Mask",
+      "folder": "Point2Mask",
+      "paper_ids": [
+        "I23-0872"
+      ],
+      "titles": [
+        "Point2Mask: Point-supervised Panoptic Segmentation via Optimal Transport"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "LiWentomng/Point2Mask",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0872\n\nPoint2Mask: Point-supervised Panoptic Segmentation via Optimal Transport\n\n- 作者实现。Point2Mask 用最优传输把点标注扩展到全景实例掩膜。 [作者仓库](https://github.com/LiWentomng/Point2Mask)\n- 查看 [README](https://github.com/LiWentomng/Point2Mask/blob/main/README.md)、[demo.py](https://github.com/LiWentomng/Point2Mask/blob/main/demo.py)、[setup.sh](https://github.com/LiWentomng/Point2Mask/blob/main/setup.sh)、[configs](https://github.com/LiWentomng/Point2Mask/tree/main/configs)。[Apache-2.0](https://github.com/LiWentomng/Point2Mask/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "LiamLian0727/WaterMask",
+      "folder": "WaterMask",
+      "paper_ids": [
+        "I23-0902"
+      ],
+      "titles": [
+        "WaterMask: Instance Segmentation for Underwater Imagery"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "mmdet3",
+      "resolved_repo": "LiamLian0727/WaterMask",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0902\n\nWaterMask: Instance Segmentation for Underwater Imagery\n\n- 作者实现。WaterMask 用多尺度特征及实例间区分增强遮挡边界。 [作者仓库](https://github.com/LiamLian0727/WaterMask)\n- 查看 [README](https://github.com/LiamLian0727/WaterMask/blob/mmdet3/README.md)、[figs](https://github.com/LiamLian0727/WaterMask/tree/mmdet3/figs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Yangr116/BoxSnake",
+      "folder": "BoxSnake",
+      "paper_ids": [
+        "I23-1802"
+      ],
+      "titles": [
+        "BoxSnake: Polygonal Instance Segmentation with Box Supervision"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "Yangr116/BoxSnake",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1802\n\nBoxSnake: Polygonal Instance Segmentation with Box Supervision\n\n- 作者实现。BoxSnake 用框标注训练多边形轮廓分割。 [作者仓库](https://github.com/Yangr116/BoxSnake)\n- 查看 [README](https://github.com/Yangr116/BoxSnake/blob/master/README.md)、[train_net.py](https://github.com/Yangr116/BoxSnake/blob/master/train_net.py)、[configs](https://github.com/Yangr116/BoxSnake/tree/master/configs)。[Apache-2.0](https://github.com/Yangr116/BoxSnake/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "liuxy1103/CRAC",
+      "folder": "CRAC",
+      "paper_ids": [
+        "I23-0973"
+      ],
+      "titles": [
+        "Learning Cross-Representation Affinity Consistency for Sparsely Supervised Biomedical Instance Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "liuxy1103/CRAC",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0973\n\nLearning Cross-Representation Affinity Consistency for Sparsely Supervised Biomedical Instance Segmentation\n\n- 作者实现。CRAC 从不同表征的亲和度一致性恢复稀疏标注实例。 [作者仓库](https://github.com/liuxy1103/CRAC)\n- 查看 [README](https://github.com/liuxy1103/CRAC/blob/main/README.md)、[main_CPSN.py](https://github.com/liuxy1103/CRAC/blob/main/main_CPSN.py)、[main_CRAC.py](https://github.com/liuxy1103/CRAC/blob/main/main_CRAC.py)、[loss](https://github.com/liuxy1103/CRAC/tree/main/loss)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "moonsh/MSI-Maximize-Support-Set-Information-ICCV2023",
+      "folder": "MSI-Maximize-Support-Set-Information-ICCV2023",
+      "paper_ids": [
+        "I23-2945"
+      ],
+      "titles": [
+        "MSI: Maximize Support-Set Information for Few-Shot Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "moonsh/MSI-Maximize-Support-Set-Information-ICCV2023",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-2945\n\nMSI: Maximize Support-Set Information for Few-Shot Segmentation\n\n- 作者实现。MSI 同时利用少样本支持图的前景和其他区域。 [作者仓库](https://github.com/moonsh/MSI-Maximize-Support-Set-Information-ICCV2023)\n- 查看 [README](https://github.com/moonsh/MSI-Maximize-Support-Set-Information-ICCV2023/blob/main/README.md)、[vat-submission.py](https://github.com/moonsh/MSI-Maximize-Support-Set-Information-ICCV2023/blob/main/vat-submission.py)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Yanfeng-Zhou/XNet",
+      "folder": "XNet",
+      "paper_ids": [
+        "I23-2109"
+      ],
+      "titles": [
+        "XNet: Wavelet-Based Low and High Frequency Fusion Networks for Fully- and Semi-Supervised Semantic Segmentation of Biomedical Images"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Yanfeng-Zhou/XNet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-2109\n\nXNet: Wavelet-Based Low and High Frequency Fusion Networks for Fully- and Semi-Supervised Semantic Segmentation of Biomedical Images\n\n- 作者实现。XNet 融合小波低频及高频，兼顾全监督和半监督掩膜。 [作者仓库](https://github.com/Yanfeng-Zhou/XNet)\n- 查看 [README](https://github.com/Yanfeng-Zhou/XNet/blob/main/README.md)、[train_sup.py](https://github.com/Yanfeng-Zhou/XNet/blob/main/train_sup.py)、[train_sup_3d.py](https://github.com/Yanfeng-Zhou/XNet/blob/main/train_sup_3d.py)、[loss](https://github.com/Yanfeng-Zhou/XNet/tree/main/loss)。[MIT](https://github.com/Yanfeng-Zhou/XNet/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "mt-cly/FPR",
+      "folder": "FPR",
+      "paper_ids": [
+        "I23-0168"
+      ],
+      "titles": [
+        "FPR: False Positive Rectification for Weakly Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "mt-cly/FPR",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0168\n\nFPR: False Positive Rectification for Weakly Supervised Semantic Segmentation\n\n- 作者实现。FPR 用显式假阳性修正从图像级标签得到的激活图。 [作者仓库](https://github.com/mt-cly/FPR)\n- 查看 [README](https://github.com/mt-cly/FPR/blob/master/README.md)、[run_sample.py](https://github.com/mt-cly/FPR/blob/master/run_sample.py)、[gradcam.py](https://github.com/mt-cly/FPR/blob/master/gradcam.py)、[Dataset](https://github.com/mt-cly/FPR/tree/master/Dataset)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "weijiawu/DiffuMask",
+      "folder": "DiffuMask",
+      "paper_ids": [
+        "I23-1662"
+      ],
+      "titles": [
+        "DiffuMask: Synthesizing Images with Pixel-level Annotations for Semantic Segmentation Using Diffusion Models"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "weijiawu/DiffuMask",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1662\n\nDiffuMask: Synthesizing Images with Pixel-level Annotations for Semantic Segmentation Using Diffusion Models\n\n- 作者实现。DiffuMask 从扩散注意力提取匹配的合成像素标签。 [作者仓库](https://github.com/weijiawu/DiffuMask)\n- 查看 [README](https://github.com/weijiawu/DiffuMask/blob/main/README.md)、[infer_aff.py](https://github.com/weijiawu/DiffuMask/blob/main/infer_aff.py)、[train_aff.py](https://github.com/weijiawu/DiffuMask/blob/main/train_aff.py)、[src](https://github.com/weijiawu/DiffuMask/tree/main/src)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "hlamdouar/CAMEVAL",
+      "folder": "CAMEVAL",
+      "paper_ids": [
+        "I23-0745"
+      ],
+      "titles": [
+        "The Making and Breaking of Camouflage"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "hlamdouar/CAMEVAL",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0745\n\nThe Making and Breaking of Camouflage\n\n- 作者评估源码。从 eval.py 及评估 notebook 查伪装指标与输入约定。 [作者仓库](https://github.com/hlamdouar/CAMEVAL)\n- 查看 [README](https://github.com/hlamdouar/CAMEVAL/blob/main/README.md)、[eval.py](https://github.com/hlamdouar/CAMEVAL/blob/main/eval.py)、[eval_demo.ipynb](https://github.com/hlamdouar/CAMEVAL/blob/main/eval_demo.ipynb)、[asset](https://github.com/hlamdouar/CAMEVAL/tree/main/asset)。[MIT](https://github.com/hlamdouar/CAMEVAL/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "wogur110/PNI_Anomaly_Detection",
+      "folder": "PNI_Anomaly_Detection",
+      "paper_ids": [
+        "I23-0044"
+      ],
+      "titles": [
+        "PNI: Industrial Anomaly Detection using Position and Neighborhood Information"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "wogur110/PNI_Anomaly_Detection",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0044\n\nPNI: Industrial Anomaly Detection using Position and Neighborhood Information\n\n- 作者实现。PNI 以位置与邻域的正常特征分布估计工业缺陷。 [作者仓库](https://github.com/wogur110/PNI_Anomaly_Detection)\n- 查看 [README](https://github.com/wogur110/PNI_Anomaly_Detection/blob/main/README.md)、[train_coreset_distribution.py](https://github.com/wogur110/PNI_Anomaly_Detection/blob/main/train_coreset_distribution.py)、[evaluate_amap_on_MVTecAD_WR101.sh](https://github.com/wogur110/PNI_Anomaly_Detection/blob/main/evaluate_amap_on_MVTecAD_WR101.sh)、[analysis_code](https://github.com/wogur110/PNI_Anomaly_Detection/tree/main/analysis_code)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Sam1224/SCCAN",
+      "folder": "SCCAN",
+      "paper_ids": [
+        "I23-1775"
+      ],
+      "titles": [
+        "Self-Calibrated Cross Attention Network for Few-Shot Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "Sam1224/SCCAN",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1775\n\nSelf-Calibrated Cross Attention Network for Few-Shot Segmentation\n\n- 作者实现。少样本交叉注意力自校准提示图与待分割图的前景。 [作者仓库](https://github.com/Sam1224/SCCAN)\n- 查看 [README](https://github.com/Sam1224/SCCAN/blob/master/README.md)、[train_sccan.py](https://github.com/Sam1224/SCCAN/blob/master/train_sccan.py)、[test_sccan.py](https://github.com/Sam1224/SCCAN/blob/master/test_sccan.py)、[config](https://github.com/Sam1224/SCCAN/tree/master/config)。[仓库许可文件](https://github.com/Sam1224/SCCAN/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "baaivision/Painter",
+      "folder": "Painter",
+      "paper_ids": [
+        "I23-1598"
+      ],
+      "titles": [
+        "SegGPT: Towards Segmenting Everything In Context"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "baaivision/Painter",
+      "scope_paths": [
+        "SegGPT",
+        "Painter"
+      ],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1598\n\nSegGPT: Towards Segmenting Everything In Context\n\n- 作者实现。主仓库包含 Painter 和 SegGPT，按 README 找 SegGPT 的示例分割路径。 [作者仓库](https://github.com/baaivision/Painter)\n- 查看 [SegGPT](https://github.com/baaivision/Painter/tree/main/SegGPT)、[README](https://github.com/baaivision/Painter/blob/main/README.md)、[Painter](https://github.com/baaivision/Painter/tree/main/Painter)。[MIT](https://github.com/baaivision/Painter/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "shjo-april/MARS",
+      "folder": "MARS",
+      "paper_ids": [
+        "I23-0660"
+      ],
+      "titles": [
+        "MARS: Model-agnostic Biased Object Removal without Additional Supervision for Weakly-Supervised Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "shjo-april/MARS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0660\n\nMARS: Model-agnostic Biased Object Removal without Additional Supervision for Weakly-Supervised Semantic Segmentation\n\n- 作者实现。MARS 去除弱监督训练中与目标经常共现的偏置信号。 [作者仓库](https://github.com/shjo-april/MARS)\n- 查看 [README](https://github.com/shjo-april/MARS/blob/master/README.md)、[evaluate.py](https://github.com/shjo-april/MARS/blob/master/evaluate.py)、[infer_seg.py](https://github.com/shjo-april/MARS/blob/master/infer_seg.py)、[resources](https://github.com/shjo-april/MARS/tree/master/resources)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "FzJun26th/FastRecon",
+      "folder": "FastRecon",
+      "paper_ids": [
+        "I23-0359"
+      ],
+      "titles": [
+        "FastRecon: Few-shot Industrial Anomaly Detection via Fast Feature Reconstruction"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "FzJun26th/FastRecon",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0359\n\nFastRecon: Few-shot Industrial Anomaly Detection via Fast Feature Reconstruction\n\n- 作者实现。FastRecon 用少量正常样本和快速特征重建定位异常。 [作者仓库](https://github.com/FzJun26th/FastRecon)\n- 查看 [README](https://github.com/FzJun26th/FastRecon/blob/main/README.md)、[main.py](https://github.com/FzJun26th/FastRecon/blob/main/main.py)、[sampling_methods](https://github.com/FzJun26th/FastRecon/tree/main/sampling_methods)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation",
+      "folder": "Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation",
+      "paper_ids": [
+        "I23-1128"
+      ],
+      "titles": [
+        "Unmasking Anomalies in Road-Scene Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1128\n\nUnmasking Anomalies in Road-Scene Segmentation\n\n- 作者实现。Mask2Anomaly 从掩膜分类层面检测异常并抑制边界误报。 [作者仓库](https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation)\n- 查看 [README](https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation/blob/main/README.md)、[run.sh](https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation/blob/main/run.sh)、[train_net.py](https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation/blob/main/train_net.py)、[configs](https://github.com/shyam671/Mask2Anomaly-Unmasking-Anomalies-in-Road-Scene-Segmentation/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "CongHan0808/DeOP",
+      "folder": "DeOP",
+      "paper_ids": [
+        "I23-0492"
+      ],
+      "titles": [
+        "Open-Vocabulary Semantic Segmentation with Decoupled One-Pass Network"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "CongHan0808/DeOP",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0492\n\nOpen-Vocabulary Semantic Segmentation with Decoupled One-Pass Network\n\n- 作者实现。DeOP 在单次特征提取中解耦候选分块与区域分类。 [作者仓库](https://github.com/CongHan0808/DeOP)\n- 查看 [README](https://github.com/CongHan0808/DeOP/blob/master/README.md)、[train_net.py](https://github.com/CongHan0808/DeOP/blob/master/train_net.py)、[demo.py](https://github.com/CongHan0808/DeOP/blob/master/demo.py)、[configs](https://github.com/CongHan0808/DeOP/tree/master/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Ze-Yang/LGKD",
+      "folder": "LGKD",
+      "paper_ids": [
+        "I23-1826"
+      ],
+      "titles": [
+        "Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Ze-Yang/LGKD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1826\n\nLabel-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds\n\n- 作者实现。标签引导蒸馏保留旧类并扩展增量分割。 [作者仓库](https://github.com/Ze-Yang/LGKD)\n- 查看 [README](https://github.com/Ze-Yang/LGKD/blob/main/README.md)、[run.py](https://github.com/Ze-Yang/LGKD/blob/main/run.py)、[train.py](https://github.com/Ze-Yang/LGKD/blob/main/train.py)、[dataset](https://github.com/Ze-Yang/LGKD/tree/main/dataset)。[含非商业条款，详见仓库许可](https://github.com/Ze-Yang/LGKD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "zbwxp/Dynamic-Token-Pruning",
+      "folder": "Dynamic-Token-Pruning",
+      "paper_ids": [
+        "I23-1455"
+      ],
+      "titles": [
+        "Dynamic Token Pruning in Plain Vision Transformers for Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "zbwxp/Dynamic-Token-Pruning",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1455\n\nDynamic Token Pruning in Plain Vision Transformers for Semantic Segmentation\n\n- 作者实现。动态 token 剪枝从密集分割中的高置信位置省计算。 [作者仓库](https://github.com/zbwxp/Dynamic-Token-Pruning)\n- 查看 [README](https://github.com/zbwxp/Dynamic-Token-Pruning/blob/main/README.md)、[mmseg_custom](https://github.com/zbwxp/Dynamic-Token-Pruning/tree/main/mmseg_custom)。[BSD，具体条款见文件](https://github.com/zbwxp/Dynamic-Token-Pruning/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "facebookresearch/VLPart",
+      "folder": "VLPart",
+      "paper_ids": [
+        "I23-1425"
+      ],
+      "titles": [
+        "Going Denser with Open-Vocabulary Part Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "facebookresearch/VLPart",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1425\n\nGoing Denser with Open-Vocabulary Part Segmentation\n\n- 作者实现。VLPart 将开放词表识别下沉至对象部件。 [作者仓库](https://github.com/facebookresearch/VLPart)\n- 查看 [README](https://github.com/facebookresearch/VLPart/blob/main/README.md)、[train_net.py](https://github.com/facebookresearch/VLPart/blob/main/train_net.py)、[configs](https://github.com/facebookresearch/VLPart/tree/main/configs)。[MIT](https://github.com/facebookresearch/VLPart/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "AI-Application-and-Integration-Lab/CL4WSIS",
+      "folder": "CL4WSIS",
+      "paper_ids": [
+        "I23-0543"
+      ],
+      "titles": [
+        "Class-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "AI-Application-and-Integration-Lab/CL4WSIS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0543\n\nClass-incremental Continual Learning for Instance Segmentation with Image-level Weak Supervision\n\n- 作者实现。在类别增量中用图像级弱监督保留实例掩膜。 [作者仓库](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS)\n- 查看 [README](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS/blob/master/README.md)、[run.py](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS/blob/master/run.py)、[train.py](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS/blob/master/train.py)、[dataset](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS/tree/master/dataset)。[MIT](https://github.com/AI-Application-and-Integration-Lab/CL4WSIS/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "susaha/edaps",
+      "folder": "edaps",
+      "paper_ids": [
+        "I23-1289"
+      ],
+      "titles": [
+        "EDAPS: Enhanced Domain-Adaptive Panoptic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "susaha/edaps",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-1289\n\nEDAPS: Enhanced Domain-Adaptive Panoptic Segmentation\n\n- 作者实现。EDAPS 联合实例和语义适配到新域。 [作者仓库](https://github.com/susaha/edaps)\n- 查看 [README](https://github.com/susaha/edaps/blob/main/README.md)、[run_experiments.py](https://github.com/susaha/edaps/blob/main/run_experiments.py)、[experiments.py](https://github.com/susaha/edaps/blob/main/experiments.py)、[configs](https://github.com/susaha/edaps/tree/main/configs)。[Apache-2.0](https://github.com/susaha/edaps/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "brdav/cma",
+      "folder": "cma",
+      "paper_ids": [
+        "I23-0085"
+      ],
+      "titles": [
+        "Contrastive Model Adaptation for Cross-Condition Robustness in Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "brdav/cma",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-0085\n\nContrastive Model Adaptation for Cross-Condition Robustness in Semantic Segmentation\n\n- 作者实现。跨条件的对比式无源语义分割适配。 [作者仓库](https://github.com/brdav/cma)\n- 查看 [README](https://github.com/brdav/cma/blob/main/README.md)、[configs](https://github.com/brdav/cma/tree/main/configs)。[MIT](https://github.com/brdav/cma/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "aim-uofa/SegPrompt",
+      "folder": "SegPrompt",
+      "paper_ids": [
+        "I23-2136"
+      ],
+      "titles": [
+        "SegPrompt: Boosting Open-world Segmentation via Category-level Prompt Learning"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "aim-uofa/SegPrompt",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "I23-2136\n\nSegPrompt: Boosting Open-world Segmentation via Category-level Prompt Learning\n\n- 作者实现。类别级提示提升开放实例分割的提议质量。 [作者仓库](https://github.com/aim-uofa/SegPrompt)\n- 查看 [README](https://github.com/aim-uofa/SegPrompt/blob/main/README.md)、[configs](https://github.com/aim-uofa/SegPrompt/tree/main/configs)。[BSD，具体条款见文件](https://github.com/aim-uofa/SegPrompt/blob/main/LICENSE)。"
+      }
+    }
+  ]
+}
