@@ -1,0 +1,168 @@
+{
+  "folder": "ml-fastvit",
+  "repo": "apple-aiml-research/ml-fastvit",
+  "resolved_repo": "apple-aiml-research/ml-fastvit",
+  "status": "imported",
+  "upstream_commit": "441ad35437f14b3b13f37ac391726e096d4e0e72",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "1734e768f5c53b5852d07a62cc1cbc5960d2fda45dfe3996dca46d9a2cd13bb7",
+  "scope_paths": [],
+  "license_label": "Apple software license",
+  "source_file_count": 24,
+  "code_file_count": 11,
+  "source_bytes": 3862532,
+  "example_file": "export_model.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "56ee291cff411ba879fe54a02b50b8ccd9d36003",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "ACKNOWLEDGEMENTS",
+      "sha": "bc67583aa0a4673f63151b11196d42ea514c39e1",
+      "mode": "100644",
+      "bytes": 37036
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d6e0eb7a480d0a6603bfadcf2476df097ae4ab24",
+      "mode": "100644",
+      "bytes": 2666
+    },
+    {
+      "path": "README.md",
+      "sha": "dade95935e263d349498d7d4d8a4bac9c1ef6267",
+      "mode": "100644",
+      "bytes": 15446
+    },
+    {
+      "path": "docs/intro/acc_vs_latency.png",
+      "sha": "dcd560d6da419932d30d2a050d56e8263e1d1ffc",
+      "mode": "100644",
+      "bytes": 183085
+    },
+    {
+      "path": "docs/latency/ma36.PNG",
+      "sha": "1e2ee9cbb6a667b9f5fe364d991fa763f6af3e2e",
+      "mode": "100644",
+      "bytes": 534689
+    },
+    {
+      "path": "docs/latency/s12.PNG",
+      "sha": "4078c3a4d368d672dc3cfffc27a7e75c01342507",
+      "mode": "100644",
+      "bytes": 479104
+    },
+    {
+      "path": "docs/latency/sa12.PNG",
+      "sha": "38675e743f5c1b72c67749e53aa1cff27749c5ce",
+      "mode": "100644",
+      "bytes": 490988
+    },
+    {
+      "path": "docs/latency/sa24.PNG",
+      "sha": "ba9db6118dcad815fa4ca3a620bc89328a8e50a0",
+      "mode": "100644",
+      "bytes": 516113
+    },
+    {
+      "path": "docs/latency/sa36.PNG",
+      "sha": "b71a2698eaf2b2b549ad067534fd3645568e3d8f",
+      "mode": "100644",
+      "bytes": 528560
+    },
+    {
+      "path": "docs/latency/t12.PNG",
+      "sha": "c7a9b0d0a49f92c9730cd4194e73e61930af2cdc",
+      "mode": "100644",
+      "bytes": 464719
+    },
+    {
+      "path": "docs/latency/t8.PNG",
+      "sha": "97d350dd23d63a4bed6267014002f22f2b920913",
+      "mode": "100644",
+      "bytes": 483676
+    },
+    {
+      "path": "export_model.py",
+      "sha": "54a5a14f3d5fa8d6b1b0305990ae179221f64b23",
+      "mode": "100644",
+      "bytes": 2479
+    },
+    {
+      "path": "misc/__init__.py",
+      "sha": "1aafce737c3cd106bcf118016d5f870960269779",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "misc/cosine_annealing.py",
+      "sha": "ef52fcb78b8e2ddf2ce56c5cda9eff876b1206df",
+      "mode": "100644",
+      "bytes": 1509
+    },
+    {
+      "path": "misc/distillation_loss.py",
+      "sha": "660677a087c6f3d800806929b5d544bdc3c15a2c",
+      "mode": "100644",
+      "bytes": 2947
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "db3e723822e9efe6a57c23d540b92b9a48e9cf29",
+      "mode": "100644",
+      "bytes": 251
+    },
+    {
+      "path": "models/fastvit.py",
+      "sha": "6f0363ea7a219828345fb8901ccf098a152e3eed",
+      "mode": "100644",
+      "bytes": 36450
+    },
+    {
+      "path": "models/modules/__init__.py",
+      "sha": "1aafce737c3cd106bcf118016d5f870960269779",
+      "mode": "100644",
+      "bytes": 104
+    },
+    {
+      "path": "models/modules/mobileone.py",
+      "sha": "6cc4a3612f7d7ce639d1b333bd0e110e930ff759",
+      "mode": "100644",
+      "bytes": 11399
+    },
+    {
+      "path": "models/modules/replknet.py",
+      "sha": "2af0157fbec55c216e06ef9a55f4a98e13a29d46",
+      "mode": "100644",
+      "bytes": 6020
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "82601f0ab5a9e532be9dd57f454b02fb26348149",
+      "mode": "100644",
+      "bytes": 11
+    },
+    {
+      "path": "train.py",
+      "sha": "426704eed499ee3901b3fa968176f5bd2a9cf154",
+      "mode": "100644",
+      "bytes": 46744
+    },
+    {
+      "path": "validate.py",
+      "sha": "50b5c56c8624c4981b0522a8f40a85f2b2a6b0a8",
+      "mode": "100644",
+      "bytes": 16610
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

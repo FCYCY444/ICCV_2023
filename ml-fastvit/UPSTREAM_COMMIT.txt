@@ -1,0 +1,6 @@
+Original source: https://github.com/apple-aiml-research/ml-fastvit
+Resolved source: https://github.com/apple-aiml-research/ml-fastvit
+Imported upstream SHA: 441ad35437f14b3b13f37ac391726e096d4e0e72
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
