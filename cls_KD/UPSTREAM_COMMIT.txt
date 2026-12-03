@@ -1,0 +1,6 @@
+Original source: https://github.com/yzd-v/cls_KD
+Resolved source: https://github.com/yzd-v/cls_KD
+Imported upstream SHA: 1e5d48f36957ee460d39d7ebc592c6cc7f8f3d66
+Branch: 1.0
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
