@@ -1,0 +1,48 @@
+{
+  "folder": "dysample",
+  "repo": "tiny-smart/dysample",
+  "resolved_repo": "tiny-smart/dysample",
+  "status": "imported",
+  "upstream_commit": "81a1de5caa95d55a0f5488425fa53ec7ef47f8f0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "037ab2cdcc713db7d6f647f70fd7f1c5c6eb7141d89f6ca8305657c2ccddcf74",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 4,
+  "code_file_count": 1,
+  "source_bytes": 33572,
+  "example_file": "dysample.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "c69d7b13ee76f808082f543e08dce4d0026365cd",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "README.md",
+      "sha": "14d365a25efa601ce9d83367cd11aac9bfbdf65c",
+      "mode": "100644",
+      "bytes": 7980
+    },
+    {
+      "path": "complexity.jpg",
+      "sha": "45b9d32e4fd1813568e49da937c302a640d204f7",
+      "mode": "100644",
+      "bytes": 21015
+    },
+    {
+      "path": "dysample.py",
+      "sha": "356ef4514597e1fed4d429a317612e4ec9c5c74c",
+      "mode": "100644",
+      "bytes": 3511
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

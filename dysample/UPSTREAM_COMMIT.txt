@@ -1,0 +1,6 @@
+Original source: https://github.com/tiny-smart/dysample
+Resolved source: https://github.com/tiny-smart/dysample
+Imported upstream SHA: 81a1de5caa95d55a0f5488425fa53ec7ef47f8f0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
