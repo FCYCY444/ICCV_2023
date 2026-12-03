@@ -1,0 +1,6 @@
+Original source: https://github.com/TinyTigerPan/BCKD
+Resolved source: https://github.com/TinyTigerPan/BCKD
+Imported upstream SHA: 121c9aa272c9195c0f05cd12727bfe57636a5005
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
