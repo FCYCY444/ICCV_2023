@@ -1,0 +1,6 @@
+Original source: https://github.com/Amshaker/SwiftFormer
+Resolved source: https://github.com/Amshaker/SwiftFormer
+Imported upstream SHA: 4aa6cd67527baae00390b58134fa8954e06c5431
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

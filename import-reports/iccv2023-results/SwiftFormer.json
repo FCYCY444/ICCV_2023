@@ -1,0 +1,144 @@
+{
+  "folder": "SwiftFormer",
+  "repo": "Amshaker/SwiftFormer",
+  "resolved_repo": "Amshaker/SwiftFormer",
+  "status": "imported",
+  "upstream_commit": "4aa6cd67527baae00390b58134fa8954e06c5431",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "8dc4e3210ea7538a4b9b6cd364a8149b3731efa3af4df69f633c88a8a52c9e23",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 20,
+  "code_file_count": 12,
+  "source_bytes": 9441607,
+  "example_file": "main.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "f284494d80d66ed70ae071169ba7ad3663ab962d",
+      "mode": "100644",
+      "bytes": 9852
+    },
+    {
+      "path": "dist_test.sh",
+      "sha": "d64436607594d30ab78c7971c9f1c327bcaf7dde",
+      "mode": "100644",
+      "bytes": 303
+    },
+    {
+      "path": "dist_train.sh",
+      "sha": "2578b11236f8ab49b20f103938b8396082e376c3",
+      "mode": "100644",
+      "bytes": 875
+    },
+    {
+      "path": "images/Swiftformer_performance.png",
+      "sha": "ff2406d57b08987a4f00be69d54cfb7ef990be83",
+      "mode": "100644",
+      "bytes": 488541
+    },
+    {
+      "path": "images/attention_comparison.pdf",
+      "sha": "3ab4736822df88e1334b97503036d7092ec64cd3",
+      "mode": "100644",
+      "bytes": 162909
+    },
+    {
+      "path": "images/attentions_comparison.png",
+      "sha": "f65c0cbb27ef073d7d627ee8ae9f418e464fb965",
+      "mode": "100644",
+      "bytes": 684826
+    },
+    {
+      "path": "images/detection_seg.png",
+      "sha": "966cba59d28902e2867562657c806fd49c4fd18b",
+      "mode": "100644",
+      "bytes": 3881700
+    },
+    {
+      "path": "images/semantic_seg.png",
+      "sha": "987c173e7fb1ca4712021cdb34cb2720663f7cfc",
+      "mode": "100644",
+      "bytes": 4141557
+    },
+    {
+      "path": "main.py",
+      "sha": "5d56a3eef4eda784df3b86382803a7e0205a1d7f",
+      "mode": "100644",
+      "bytes": 19320
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "b07c562b4116451e236f18344119886346ce90ca",
+      "mode": "100644",
+      "bytes": 87
+    },
+    {
+      "path": "models/swiftformer.py",
+      "sha": "b545557ef5bba4a467aa710b72860eace020a68a",
+      "mode": "100644",
+      "bytes": 17557
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "dac9a80eaeb5e0ab9ad696f872d97854b05d5e1d",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "slurm_train.sh",
+      "sha": "85f485a23e4dcd16aeda3587483b6e2665a35c59",
+      "mode": "100644",
+      "bytes": 592
+    },
+    {
+      "path": "util/__init__.py",
+      "sha": "9ad1376ecce0d389c3dd5cbfa6616082a1f4a3eb",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "util/datasets.py",
+      "sha": "0aa6ea6532475d29b2a743dd4c0ae90c82aa7860",
+      "mode": "100644",
+      "bytes": 4521
+    },
+    {
+      "path": "util/engine.py",
+      "sha": "f25839f861647fd31d69fe9c6d3f5baec7e74e4a",
+      "mode": "100644",
+      "bytes": 3645
+    },
+    {
+      "path": "util/losses.py",
+      "sha": "c332136ed2b744b0ffc8bd661de9c12848fa053f",
+      "mode": "100644",
+      "bytes": 2721
+    },
+    {
+      "path": "util/samplers.py",
+      "sha": "84545d18011d5ba80a3a602d3457bf4401ca35ff",
+      "mode": "100644",
+      "bytes": 2200
+    },
+    {
+      "path": "util/utils.py",
+      "sha": "70b3858bf2e602128b450c4a8a8d3df1739db830",
+      "mode": "100644",
+      "bytes": 8807
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
