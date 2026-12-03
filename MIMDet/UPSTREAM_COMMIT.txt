@@ -1,0 +1,6 @@
+Original source: https://github.com/hustvl/MIMDet
+Resolved source: https://github.com/hustvl/MIMDet
+Imported upstream SHA: fb0aaa1d756c2fe6a6e84ea36cff5c2d5d1dc38c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,144 @@
+{
+  "folder": "MIMDet",
+  "repo": "hustvl/MIMDet",
+  "resolved_repo": "hustvl/MIMDet",
+  "status": "imported",
+  "upstream_commit": "fb0aaa1d756c2fe6a6e84ea36cff5c2d5d1dc38c",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "ab774be9bf5cfcd787e080f4d8f2a66c01aaacad3166add3b408ea8f781f313c",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 20,
+  "code_file_count": 16,
+  "source_bytes": 326484,
+  "example_file": "lazyconfig_train_net.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "53c147f1ff538cebb592c2c8ead7e49774f8ef4b",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "LICENSE",
+      "sha": "e4e6b2adc329efe5d7f83b956c59811a1fe39cc2",
+      "mode": "100644",
+      "bytes": 1082
+    },
+    {
+      "path": "MIMDet.png",
+      "sha": "b72391c5457ea2cfd34f29fcb9b57c040affdd0f",
+      "mode": "100644",
+      "bytes": 240110
+    },
+    {
+      "path": "README.md",
+      "sha": "0f03a52d9315ad44f7442163b73df68c9269923e",
+      "mode": "100644",
+      "bytes": 9230
+    },
+    {
+      "path": "configs/benchmarking/benchmarking_mask_rcnn_base_FPN_100ep_LSJ_mae.py",
+      "sha": "630beb89f87b73531e7fc9ac43f75e0b95c4141e",
+      "mode": "100644",
+      "bytes": 6831
+    },
+    {
+      "path": "configs/benchmarking/benchmarking_mask_rcnn_base_FPN_25ep_LSJ_mae.py",
+      "sha": "4553b57fd7fe64ea31ab0f12bb39b8ad643597be",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "configs/benchmarking/benchmarking_mask_rcnn_base_FPN_50ep_LSJ_mae.py",
+      "sha": "e7c653a435237dd1474d73fcf430097fa67728e2",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "configs/coco.py",
+      "sha": "e0657a5600c12df7b90d7969fe5ba8f215f31757",
+      "mode": "100644",
+      "bytes": 1293
+    },
+    {
+      "path": "configs/common.py",
+      "sha": "2ab251acb313c048ca472da84af4bd3177f23e4b",
+      "mode": "100644",
+      "bytes": 5974
+    },
+    {
+      "path": "configs/mimdet/mimdet_vit_base_mask_rcnn_fpn_sr_0p5_800_1333_4xdec_coco_3x.py",
+      "sha": "960c45cfe8415a8f0cf98bc404414f870426f224",
+      "mode": "100644",
+      "bytes": 7039
+    },
+    {
+      "path": "configs/mimdet/mimdet_vit_large_mask_rcnn_fpn_sr_0p5_800_1333_4xdec_coco_3x.py",
+      "sha": "b9501b0c4e3542b6fb12a8278f237a3c14742af7",
+      "mode": "100644",
+      "bytes": 673
+    },
+    {
+      "path": "lazyconfig_train_net.py",
+      "sha": "991fa00f4737b1a74edd30c03c77ca81b242685d",
+      "mode": "100644",
+      "bytes": 4785
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "3e09709860aed2c5e8d5cee2018c864432473711",
+      "mode": "100644",
+      "bytes": 270
+    },
+    {
+      "path": "models/benchmarking.py",
+      "sha": "65b3375c63de68b7ac822b6919051f70650ab58a",
+      "mode": "100644",
+      "bytes": 25933
+    },
+    {
+      "path": "models/mimdet.py",
+      "sha": "f0470068322dedda690ae7ac2fb1ff27ef1170fc",
+      "mode": "100644",
+      "bytes": 14060
+    },
+    {
+      "path": "models/modeling/__init__.py",
+      "sha": "c769a922c47db9bbb1bed3379bf96a1c02c6b7c7",
+      "mode": "100644",
+      "bytes": 59
+    },
+    {
+      "path": "models/modeling/postprocessing.py",
+      "sha": "d1e3abcf76871b4558dc9a69d36bdd9ec5948965",
+      "mode": "100644",
+      "bytes": 2822
+    },
+    {
+      "path": "models/modeling/rcnn.py",
+      "sha": "7d6b1a59a95e26908fa6bbabd3cccd5d01ad736d",
+      "mode": "100644",
+      "bytes": 630
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/pos_embed.py",
+      "sha": "aa11d60db65fa98c140e7d75bdf985ff7ece8f18",
+      "mode": "100644",
+      "bytes": 4836
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
